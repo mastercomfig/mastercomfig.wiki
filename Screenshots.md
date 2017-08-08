@@ -6,7 +6,7 @@
 
 Thanks to ZeRo5 on tftv for these screenshots.
 
-![Process mid](Process midhttp://i.imgur.com/MNKqJQ0.jpg)
+![Process mid](http://i.imgur.com/MNKqJQ0.jpg)
 
 ![Process mid platform](http://i.imgur.com/aRQVFdy.jpg)
 
