@@ -1,10 +1,10 @@
-## Can't move or shoot in local servers
+## Can't move or shoot in local servers or local server crashes
 
 Enter `host_thread_mode 0` in console. When you're done, switch it back to `host_thread_mode 1`.
 
 ## Models are black unless you're very close to them
 
-Enter `mat_mipmaptextures 0` in console. Unfortunately, this decreases performance by a bit.
+Enter `mat_forcemanagedtextureintohardware 0` in console.
 
 ## Engine hunk overflow on custom maps
 
