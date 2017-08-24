@@ -1,1 +1,1 @@
-Welcome to the master comfig wiki!
+Welcome to the mastercomfig wiki!
