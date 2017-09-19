@@ -13,3 +13,7 @@ Enter `r_hunkalloclightmaps 0` when you want to load that certain map. The light
 ## My autoexec isn't working!
 
 The autoexec provided by the mastercomfig is overriding your autoexec. You'll have to delete `mastercoms/cfg/autoexec.cfg` and add `exec comfig` to your own autoexec.
+
+## Item panels are taking too long to load!
+
+Try setting `tf_time_loading_item_panels 0.0005`.
