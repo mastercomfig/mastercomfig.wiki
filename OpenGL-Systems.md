@@ -30,9 +30,7 @@ stutters as shaders are loaded on demand, or they may not work at all.
 However, I think for long game runs, having shader linking disabled will result in better
 performance over a long time, since useless shaders will never have to be loaded.
 
-To disable this shader process, simple copy `glbaseshaders.cfg` and `glshaders.cfg` to
-`GAME_FOLDER/tf/custom/mastercoms`. Say yes when prompted to overwrite `glbaseshaders.cfg`.
+To disable this shader process, simple make two empty files: `glbaseshaders.cfg` and `glshaders.cfg`,
+then put them in `GAME_FOLDER/tf/custom/mastercoms`.
 
-To re-enable the shader process, delete `glshaders.cfg` and overwrite `glbaseshaders.cfg` 
-with the one provided in the main config folder.
-
+To re-enable the shader process, delete `glshaders.cfg` and `glbaseshaders.cfg`.
