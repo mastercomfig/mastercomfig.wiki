@@ -1,6 +1,6 @@
 **Note: These are only for OpenGL based systems: Linux and macOS.**
 
-# Native Libraries
+## Native Libraries
 
 **Warning: it is unknown whether using native libraries is safe to do due to VAC (Valve Anti-Cheat). Continue at your own risk
 of having your account VAC banned, which is a permanent, non-negotiable ban that removes your
@@ -18,7 +18,7 @@ provide them, so make sure you have the 32-bit/multilib versions of `gperftools`
 It's unknown if you can be VAC banned for this, but it is modifying libraries, which should be
 restricted by VAC. So, do it at your own risk. I am not responsible for any VAC bans you may receive.
 
-# Disabling shader compilation on start
+## Disabling shader compilation on start
 Although this config does allow for greater memory usage for the shader linking 
 that is run on game launch, and removes outdated shader listings, some of you
 may not want to wait at all for the shaders because your driver (Mesa) does not support
