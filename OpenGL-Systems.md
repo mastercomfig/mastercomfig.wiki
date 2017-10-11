@@ -31,6 +31,6 @@ However, I think for long game runs, having shader linking disabled will result 
 performance over a long time, since useless shaders will never have to be loaded.
 
 To disable this shader process, simple make two empty files: `glbaseshaders.cfg` and `glshaders.cfg`,
-then put them in `GAME_FOLDER/tf/custom/mastercoms`.
+then put them in `TF2_FOLDER/tf/custom/mastercomfig`.
 
 To re-enable the shader process, delete `glshaders.cfg` and `glbaseshaders.cfg`.
