@@ -8,8 +8,8 @@ inventory and prevents you from connecting to VAC-secured servers.**
 
 _This has nothing to do with my config. My config is safe, and will not get you VAC banned._
 
-Disabling the Steam runtime is not enough to use native libraries on TF2 as the 
-TF2 launcher script shades in some libraries.
+Disabling the Steam runtime using Linux Steam Integration or through command line variables
+is not enough to use native libraries on TF2 as the TF2 launcher script shades in some libraries.
 
 Go to `GAME_FOLDER/bin` and delete `libSDL2-2.0.so.0`, and `libtcmalloc_minimal.so.4`. 
 Now, Team Fortress 2 will not be able to load these libraries. The system will have to 
@@ -17,9 +17,6 @@ provide them, so make sure you have the 32-bit/multilib versions of `gperftools`
 
 It's unknown if you can be VAC banned for this, but it is modifying libraries, which should be
 restricted by VAC. So, do it at your own risk. I am not responsible for any VAC bans you may receive.
-
-
-**NOTE: If you run Solus, Arch or Fedora you are better off using [linux-steam-integration](https://github.com/solus-project/linux-steam-integration) instead.** It is a far more effective and clean solution. It's been tested and reported to fix several issues as well as improve performance in many games. It is also fully togglable.
 
 ## Disabling shader compilation on start
 Although this config does allow for greater memory usage for the shader linking 
