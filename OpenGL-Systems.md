@@ -18,6 +18,8 @@ provide them, so make sure you have the 32-bit/multilib versions of `gperftools`
 It's unknown if you can be VAC banned for this, but it is modifying libraries, which should be
 restricted by VAC. So, do it at your own risk. I am not responsible for any VAC bans you may receive.
 
+**NOTE: If you run Solus, Arch or Fedora you're better off using [linux-steam-integration](https://github.com/solus-project/linux-steam-integration)** Since it's a far more effective and clean solution. It's been tested and reported to fix several issues as well as improve performance in many games. It is also fully togglable.
+
 ## Disabling shader compilation on start
 Although this config does allow for greater memory usage for the shader linking 
 that is run on game launch, and removes outdated shader listings, some of you
