@@ -11,7 +11,7 @@ _This has nothing to do with my config. My config is safe, and will not get you 
 Disabling the Steam runtime using Linux Steam Integration or through command line variables
 is not enough to use native libraries on TF2 as the TF2 launcher script shades in some libraries.
 
-Go to `GAME_FOLDER/bin` and delete `libSDL2-2.0.so.0`, and `libtcmalloc_minimal.so.4`. 
+Go to `TF2_FOLDER/bin` and delete `libSDL2-2.0.so.0`, and `libtcmalloc_minimal.so.4`. 
 Now, Team Fortress 2 will not be able to load these libraries. The system will have to 
 provide them, so make sure you have the 32-bit/multilib versions of `gperftools` and `sdl2`.
 
