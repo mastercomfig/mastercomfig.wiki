@@ -4,7 +4,7 @@ Enter `host_thread_mode 0` in console. When you're done, switch it back to `host
 
 ## Models are black unless you're very close to them
 
-Enter `mat_forcemanagedtextureintohardware 0` in console.
+Enter `mat_forcemanagedtextureintohardware 0` in console. If it is still not fixed, use `mat_mipmaptextures 0`, at a performance loss.
 
 ## Engine hunk overflow on custom maps
 
