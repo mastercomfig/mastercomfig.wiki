@@ -1,8 +1,8 @@
 ## Bad launch options
 * `-noipx` : Does not exist and never existed in Source.
-* '-heapsize` : Does not exist. It never really worked in Source and was removed in an old update.
+* `-heapsize` : Does not exist. It never really worked in Source and was removed in an old update.
 * `-nocrashdialog` : Does not improve FPS, plus it makes crashes harder to troubleshoot.
-* `+exec autoexec` : `autoexec.cfg` is already ran on startup, there is no need to run it again
+* `+exec autoexec` : autoexec.cfg is already ran on startup, there is no need to run it again
 * `+map_background` : Team Fortress 2 has a much more advanced preload system now, so map backgrounds are not needed. If you are using them to bypass sv_pure through preloading, that's fine.
 
 ## Resolution and windows launch options
