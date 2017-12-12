@@ -1,15 +1,15 @@
 ## DXLevel Launch Options
 These launch options should be added to first launch, and then removed.
 
-Windows (recommended dxlevel):
+### Windows (recommended dxlevel)
 * **-dxlevel 95**: Shader Model 3 (default)
 
-Windows (alternative dxlevels):
+### Windows (alternative dxlevels)
 * **-dxlevel 90**: Shader Model 2
 * **-dxlevel 98**: DirectX 9Ex
 * **-dxlevel 100**: DirectX 9Ex (no support fallbacks)
 
-OpenGL (Linux and macOS) (required dxlevel):
+### OpenGL (Linux and macOS) (required dxlevel)
 * **-dxlevel 92**: OpenGL dxlevel
 
 ## Launch Options
@@ -35,12 +35,8 @@ OpenGL (Linux and macOS) (required dxlevel):
 * **-NoQueuedPacketThread**: disable the net queued packet thread, use with net_queued_packet_thread 0
 
 ## Niche Launch Options
-* **-nosrgb**: disables SRGB (limits variety of colors), very bright lighting, flatter colors, more FPS
-* **-nops2b**: uses pixel shaders 2.0 instead of 2.0b, makes fog thicker, more frames on really old/bad GPUs
-* **-r_emulate_gl**: emulates OpenGL, FPS boost on certain cards/drivers for Windows, probably NVidia cards (makes flamethrower particles invisible)
 * **-nostartupsound**: disable game music on main menu
 * **-nosound**: disables sound, no performance boost unless your drivers are slow
-* **-mat_softwaretl**: forces software vertex processing, might be good for very bad GPUs and low resolution, will decrease FPS otherwise
 * **-small**: allow for resolutions smaller than 640x480
 
 ## Experimental Launch Options
