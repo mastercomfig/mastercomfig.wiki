@@ -1,0 +1,6 @@
+These are launch options that take performance or making the game look bad too far and are not included in the config.
+
+* -r_emulate_gl : emulates OpenGL, FPS boost on certain cards/drivers for Windows, probably NVidia cards (makes flamethrower particles invisible)
+* -nops2b : uses pixel shaders 2.0 instead of 2.0b, makes fog thicker, more frames on really old/bad GPUs
+* -nosrgb : disables SRGB (limits variety of colors), very bright lighting, flatter colors, buggy invisible character and stretched out models, random lines on screen
+* -mat_softwaretl : forces software vertex processing, might be good for bad GPUs at low resolutions, will decrease FPS other
