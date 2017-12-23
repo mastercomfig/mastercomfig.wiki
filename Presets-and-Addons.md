@@ -18,3 +18,4 @@ Any number of addons can be used together, unlike presets.
 
 * **iGPU addon** (igpu) - Optimizations for Intel integrated graphics chips or weak/old GPUs. Recommend to be used with the competitive performance or maximum performance presets.
 * **Stripped quality addon** (stripped) - Significantly reduces playability in desperation for frames on very, weak hardware. Recommended to be used with the maximum performance preset.
+* **Bad CPU addon** (badcpu) - Optimization for bad CPUs. Found in 6.1.2 beta: https://github.com/mastercoms/tf2cfg/archive/beta.zip
