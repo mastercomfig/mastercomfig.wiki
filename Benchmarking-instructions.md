@@ -86,7 +86,7 @@ If a command is mentioned in one of the sets, mention it in all of the sets, eve
 **Although the instructions are clear and are written using formal language, I would recommend taking them with a grain of salt, and if you want to add / subtract something in your benchmark and it has a reasonable reason, you are welcome to do that (even thought adding information to your benchmarks can't hurt anyone, and subtracting can...).
 
 Help: 
-[Here's a basic GitHub formatting guide in case you need it.](https://help.github.com/articles/basic-writing-and-formatting-syntax/#ignoring-markdown-formatting)
+[Here's a basic GitHub formatting guide in case you need it.](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
 
 
 @mastercoms What do you think of this page?
