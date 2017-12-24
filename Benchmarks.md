@@ -1,0 +1,2 @@
+This page is made for benchmarking and testing the effects of specific commands / sets of commands on Team Fortress 2.
+You can find a guide [here](https://github.com/mastercoms/tf2cfg/wiki/Benchmarks-of-commands) on how to post your benchmark here.
