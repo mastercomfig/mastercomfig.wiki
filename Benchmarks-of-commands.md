@@ -1,0 +1,3 @@
+Hello. Just posting benchmark results that were got using mastercomfig here won't really help, since there won't be anything to compare to. I also don't think that comparing mastercomfig to other configs should take place here, since it won't help the users of *this* config. I think that this page should be dedicated to testing how specific commands and sets of commands affect the game's performance. If you have any benchmarks of that, feel free to post them here (unless if mastercoms doesn't think it fits the wiki).
+
+**I'm not mastercoms but one of the config users**
