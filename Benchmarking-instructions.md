@@ -66,7 +66,7 @@ If a command is mentioned in one of the sets, mention it in all of the sets, eve
 
 
 * *So you made the gist and you want to post it. what do you do now?*
-* Firstly, go to the wiki page "Benchmarks"
+* Firstly, go to the wiki page ["Benchmarks"](https://github.com/mastercoms/tf2cfg/wiki/Benchmarks)
 * Click on "Edit" near the top right.
 * Scroll down to under the instructions and all the other benchmarks and:
 * (optional) Write your username
@@ -85,7 +85,7 @@ If a command is mentioned in one of the sets, mention it in all of the sets, eve
 
 **Although the instructions are clear and are written using formal language, I would recommend taking them with a grain of salt, and if you want to add / subtract something in your benchmark and it has a reasonable reason, you are welcome to do that (even thought adding information to your benchmarks can't hurt anyone, and subtracting can...).
 
-Help: 
+* #### Help: 
 [Here's a basic GitHub formatting guide in case you need it.](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
 
 
