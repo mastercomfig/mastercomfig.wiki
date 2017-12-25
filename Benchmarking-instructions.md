@@ -70,6 +70,7 @@ If a command is mentioned in one of the sets, mention it in all of the sets, eve
 * Click on "Edit" near the top right.
 * Scroll down to under the instructions and all the other benchmarks and:
 * (optional) Write your username
+* Write the date/s when you tested the commands
 * Write the set of commands you were trying to test.
 * Write how you tested them (demo, server, bots match...)
 * Write your operating system (OS)
