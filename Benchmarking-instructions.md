@@ -8,6 +8,7 @@
 ### My vision
 Hello. I think that making one place to post all the benchmarks related to mastercomfig and to TF2 code in general is better than posting those benchmarks randomly in the one of the currently 32 pages in the TF.TV thread on mastercomfig, and that's why I  decided to make this page. results that were got using only one config / set of commands using mastercomfig here won't help, since there won't be anything to compare to. I also don't think that comparing mastercomfig to other configs shouldn't take place here, since it won't help the users of ***this*** config. I think that this page should be dedicated to testing how specific commands and sets of commands affect TF2's performance. 
 
+# Benchmarking
 
 ## How to benchmark a demo
  * Download [this demo](https://mega.nz/#!f8tlhDhR!nYgghqybOK15ObUykEczewB3242XHb_bJ4JP0rv1q6k): 
@@ -17,15 +18,41 @@ Hello. I think that making one place to post all the benchmarks related to maste
  * Type in console `timedemo benchmark_test`
  * You'll get a result that will look like that: `X frames X seconds X fps ( X ms/f) X fps variability` just that all the 
  X's will be numbers. Be sure to write this result down.
- * Enter the second set of commands that you want to test and repeat.
- ###### notice: 
-* **Be sure to enter the commands that you want to test and to change them before benchmarking each demo**
-* **Be sure that the background processes while running all of the demos are as minor and as equal as you can, or else the results won't be accurate.**
+ * Enter the second set of commands that you want to test and repeat
 
-
+**While benchmarking a demo, notice:**
+* Be sure that all demos are the same demos.
 * Please benchmark using other demos than the one above only if it's necessary. For example, if you want to test the 
-effects of the command/s on a specific map that has a special prop or something else. If it's necessary you can also measure in a live match, if you know how to do that (which I don't) (will be nice to get an edit from someone who does know). For example, if you made a change to the network settings and you want to know how is that effecting the game, if you made a change to the AI system...
+effects of the command/s on a specific map that has a special prop or something else. 
+
+
+## How to benchmark a live match
+* Launch TF2 and make sure no resource heavy processes are running 
+* Enter the first set of commands you want to test
+* Get into the live match you want to benchmark
+* Type `record [name of the demo, needs to not contain spaces, doesn't need square brackets]` 
+  for example, `record benchmark_1`
+* Type `stop` in console when you want the demo to stop being recorded
+* You'll get a message that will look like this: `You Completed demo, recording time X, game frames X.` just that instead 
+  of X's there will be numbers
+* Write that result somewhere. Calculate the amount of FPS divide the game frames by the recording time
+* Get out of the match, unless you know that all the commands you want to test can be changed in-match
+* Type the second set of commands to console
+* Enter a match and repeat
+
+**While benchmarking a live match, notice that you are playing on the same map with about the same amount of players each time.**
+
+**While benchmarking a demo and a live match, notice:**
+* **Be sure that the background processes while running all of the benchmarks are as minor and as equal as you can, or else the results won't be accurate.**
+* **Be sure to enter the commands that you want to test and to change them before benchmarking each time**
+* **Be sure that expect for the commands that you are testing, all commands stay the same during all benchmarks**
+
+
+
+
   
+
+
 
 # How to Post Benchmarks 
 
@@ -43,7 +70,7 @@ effects of the command/s on a specific map that has a special prop or something 
 
 If a command is mentioned in one of the sets, mention it in all of the sets, even if it's default in TF2, it's what is set in the other sets of commands, it has a very small impact on the game and it's barely used/known, etc... 
 * (optional) Write why did you test these commands, what do they do, post screenshots of the game with each set...
-* **Write the results of the benchmark for each set of commands**
+* **Write the results of the benchmark for each set of commands. If it's a live match benchmark, write the FPS as well.**
 * How was the command tested (demo, casual, match with bots...)? If it was tested by a demo which isn't the demo above, then link the demo and write why.
 * Config version (don't say latest, say the actual version, found at the top of `mastercomfig/cfg/comfig.cfg`, like 6.1.1)
 * Config preset and addons
@@ -88,6 +115,4 @@ If a command is mentioned in one of the sets, mention it in all of the sets, eve
 
 * #### Help: 
 [Here's a basic GitHub formatting guide in case you need it.](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
-
-
-@mastercoms What do you think of this page?
+[Here's a page in the TF2 wiki about recording demos](https://wiki.teamfortress.com/wiki/Help:Recording_demos)
