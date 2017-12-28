@@ -24,25 +24,6 @@ Hello. I think that making one place to post all the benchmarks related to maste
 * Be sure that all demos are the same demos.
 * Please benchmark using other demos than the one above only if it's necessary. For example, if you want to test the 
 effects of the command/s on a specific map that has a special prop or something else. 
-
-
-## How to benchmark a live match
-* Launch TF2 and make sure no resource heavy processes are running 
-* Enter the first set of commands you want to test
-* Get into the live match you want to benchmark
-* Type `record [name of the demo, needs to not contain spaces, doesn't need square brackets]` 
-  for example, `record benchmark_1`
-* Type `stop` in console when you want the demo to stop being recorded
-* You'll get a message that will look like this: `You Completed demo, recording time X, game frames X.` just that instead 
-  of X's there will be numbers
-* Write that result somewhere. Calculate the amount of FPS divide the game frames by the recording time
-* Get out of the match, unless you know that all the commands you want to test can be changed in-match
-* Type the second set of commands to console
-* Enter a match and repeat
-
-**While benchmarking a live match, notice that you are playing on the same map with about the same amount of players each time.**
-
-**While benchmarking a demo and a live match, notice:**
 * **Be sure that the background processes while running all of the benchmarks are as minor and as equal as you can, or else the results won't be accurate.**
 * **Be sure to enter the commands that you want to test and to change them before benchmarking each time**
 * **Be sure that expect for the commands that you are testing, all commands stay the same during all benchmarks**
