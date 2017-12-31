@@ -25,15 +25,15 @@ These launch options should be added to first launch, and then removed.
 * **-swapcores**: sets the material system thread to use the 2nd thread and server thread to use the 1st
 
 ## Extra Launch Options
-* **-threads X**: _ONLY USE THIS IF YOU HAVE 6 OR MORE CORES_. How many worker threads are allowed. If you have 2 year old CPU with stronger threads, set X to logical core count minus two. If not, use physical core count minus two-threads
 * **-console**: displays console on startup
-* **-high**: runs TF2 with High priority, which runs tasks ASAP, but not before OS level tasks, more FPS and responsiveness depending on your CPU
-* **-r_emulate_gl**: emulates OpenGL, FPS boost on certain cards/drivers for Windows, probably NVidia cards
-* **-nouserclip**: uses software clipping instead of hardware user clip planes, FPS depends on your driver
-* **-primarysound**: always use a direct hardware sound buffer
-* **-snoforceformat**: do not set the hardware sound format
+* **-r_emulate_gl**: emulates OpenGL, FPS boost on most GPUs
+* **-nouserclip**: uses software clipping instead of hardware user clip planes, FPS change depends on your driver
+* **-primarysound**: always use a direct hardware sound buffer (only works on stereo or headphones), may cause sounds to not play
+* **-snoforceformat**: do not set the hardware sound buffer format, may cause sounds to not play
 * **-limitvsconst**: limits the hardware vertex shader constants to 256, FPS boost on weak GPUs
-* **-NoQueuedPacketThread**: disable the net queued packet thread, use with net_queued_packet_thread 0
+* **-NoQueuedPacketThread**: disable the net queued packet thread, use with net_queued_packet_thread 0, use only on Linux
+* **-threads X**: _ONLY USE THIS IF YOU HAVE 6 OR MORE PHYSICAL CORES_ (not logical cores or threads). How many extra worker threads are allowed. Set X to physical core count minus two.
+* **-high**: runs TF2 with High priority, which depending on your CPU may decrease or increase performance
 
 ## Niche Launch Options
 * **-nostartupsound**: disable game music on main menu
