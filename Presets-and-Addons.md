@@ -8,7 +8,8 @@ You should only be using one preset at a time.
 * **Mid quality preset** (midquality) - Enables graphical features without making them too high quality
 * **Competitive quality preset** (compquality) - Maximizes advantage through enabling visual effects
 * **Competitive performance preset** (comp) - Max FPS without visibility issues or bugs
-* **Maximum performance preset** (maxperformance) - Max FPS without caring about visibility or possible bugs
+* **Maximum performance preset** (maxperformance) - Max FPS without caring much about visibility or possible bugs
+* **Stripped performance preset** (stripped) - Significantly reduces playability in desperation for frames
 
 ## Addons
 
@@ -18,5 +19,5 @@ Any number of addons can be used together, unlike presets.
 
 * **Bad CPU** (badcpu) - Optimization for bad CPUs with two or less cores.
 * **Bad GPU** (badgpu) - Optimizations for weak Intel integrated graphics chips or weak/old GPUs. Recommend to be used with the competitive performance or maximum performance presets.
+* **SSD** (ssd) - Optimizations for when your TF2 installation is on a SSD.
 * **Transparent Viewmodels** (transparent_viewmodels) - Enables support for transparent viewmodels.
-* **Stripped quality addon** (stripped) - Significantly reduces playability in desperation for frames on very weak hardware. Recommended to be used with the maximum performance preset.
