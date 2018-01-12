@@ -38,7 +38,8 @@ These launch options should be added to first launch, and then removed.
 * **-threads X**: _ONLY USE THIS IF YOU HAVE 8 OR MORE LOGICAL CORES/THREADS_. How many extra worker threads are allowed. Set X to logical core count minus four. If your value for threads is less than 4, there is no point to using -threads.
 
 ## OpenGL Launch Options (Linux and macOS only)
-* **-gl_enablesamplerobjects** : use OpenGL Sampler Objects for better texture preloading
+* **-gl_enablesamplerobjects** : use OpenGL Sampler Objects for better texture preloading (Linux only)
+* **-gl_texclientstorage** : reduce memory usage by relying on GPU memory instead of a host copy (macOS only)
 * **-gl_nv_bindless_texturing** : use GL_NV_bindless_texture for optimized texture objects in shaders (Nvidia only)
 * **-gl_amd_pinned_memory** : use GL_AMD_pinned_memory for optimized buffer allocation (AMD only)
 
