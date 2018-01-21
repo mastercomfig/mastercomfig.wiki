@@ -22,9 +22,8 @@ These launch options should be added to first launch, and then removed.
 * **-nojoy**: stops Joystick system from starting up
 * **-nosteamcontroller**: disable Steam controller system
 * **-noff**: disables rumble system
-
 * **-softparticlesdefaultoff**: disable depth blending for particles and sprites, more FPS
-* **-reuse**:  allow network sockets to be reused when busy (sets SO_REUSEADDR), better network performance
+* **-reuse**:  allow network sockets to be reused when busy (sets `SO_REUSEADDR`), better network performance
 
 ## Extra Launch Options
 * **-console**: displays console on startup
@@ -34,14 +33,14 @@ These launch options should be added to first launch, and then removed.
 * **-primarysound**: always use a direct hardware sound buffer (only works on stereo or headphones), may cause sounds to not play
 * **-snoforceformat**: do not set the hardware sound buffer format, may cause sounds to not play
 * **-limitvsconst**: limits the hardware vertex shader constants to 256, FPS boost on weak GPUs
-* **-NoQueuedPacketThread**: disable the net queued packet thread, use with net_queued_packet_thread 0, use only on Linux
-* **-threads X**: _ONLY USE THIS IF YOU HAVE 8 OR MORE LOGICAL CORES/THREADS_. How many extra worker threads are allowed. Set X to logical core count minus four. If your value for threads is less than 4, there is no point to using -threads.
+* **-NoQueuedPacketThread**: disable the net queued packet thread, use with `net_queued_packet_thread 0`, use only on Linux
+* **-threads X**: _ONLY USE THIS IF YOU HAVE 8 OR MORE THREADS_. How many extra worker threads are allowed. Set X to thread count minus four. If your value for threads is less than 4, there is no point to using `-threads`.
 
 ## OpenGL Launch Options (Linux and macOS only)
 * **-gl_enablesamplerobjects** : use OpenGL Sampler Objects for better texture preloading (Linux only)
 * **-gl_texclientstorage** : reduce memory usage by relying on GPU memory instead of a host copy (macOS only)
-* **-gl_nv_bindless_texturing** : use GL_NV_bindless_texture for optimized texture objects in shaders (Nvidia only)
-* **-gl_amd_pinned_memory** : use GL_AMD_pinned_memory for optimized buffer allocation (AMD only)
+* **-gl_nv_bindless_texturing** : use `GL_NV_bindless_texture` for optimized texture objects in shaders (Nvidia only)
+* **-gl_amd_pinned_memory** : use `GL_AMD_pinned_memory` for optimized buffer allocation (AMD only)
 
 ## Niche Launch Options
 * **-nouserclip**: uses software clipping instead of hardware user clip planes, FPS change depends on your driver
