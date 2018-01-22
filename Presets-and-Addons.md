@@ -6,6 +6,7 @@ You should only be using one preset at a time.
 
 * **Maximum quality preset** (maxquality) - Maximum quality without caring about FPS too much
 * **Mid quality preset** (midquality) - Enables graphical features without making them too high quality
+* **Default** (default) - Disables unoptimized features and optimizes the game without making the game look bad
 * **Competitive quality preset** (compquality) - Maximizes advantage through enabling visual effects
 * **Competitive performance preset** (comp) - Max FPS without visibility issues or bugs
 * **Maximum performance preset** (maxperformance) - Max FPS without caring much about visibility or possible bugs
