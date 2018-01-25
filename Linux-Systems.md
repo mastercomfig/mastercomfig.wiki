@@ -1,4 +1,4 @@
-**Note: These are only for OpenGL based systems: Linux and macOS.**
+**Note: These instructions are only for Linux systems.**
 
 ## Native Libraries
 
