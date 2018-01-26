@@ -18,23 +18,23 @@ These launch options should be added to first launch, and then removed.
 ## Launch Options
 **Recommended**: -novid -nojoy -nosteamcontroller -noff -softparticlesdefaultoff -reuse
 
-* **-novid**: disables Valve startup logo
-* **-nojoy**: stops Joystick system from starting up
-* **-nosteamcontroller**: disable Steam controller system
-* **-noff**: disables rumble system
-* **-softparticlesdefaultoff**: disable depth blending for particles and sprites, more FPS
+* **-novid**: disables Valve startup logo, saves time
+* **-nojoy**: stops Joystick system from starting up, faster startup and less memory usage
+* **-nosteamcontroller**: disable Steam controller system, faster startup, less memory usage and less input conflicts
+* **-noff**: disables controller rumble (vibration) system, faster startup and less memory usage
+* **-softparticlesdefaultoff**: disable scene depth blending for particles and sprites, more FPS
 * **-reuse**:  allow network sockets to be reused when busy (sets `SO_REUSEADDR`), better network performance
 
 ## Extra Launch Options
 * **-console**: displays console on startup
-* **-r_emulate_gl**: emulates OpenGL, FPS boost on most GPUs
-* **-nohltv**: disables SourceTV
+* **-r_emulate_gl**: emulates OpenGL on Windows, FPS boost on most GPUs
+* **-nohltv**: disables SourceTV, faster startup and less memory usage but can't spectate through SourceTV
 * **-nostartupsound**: disable game music on main menu
 * **-primarysound**: always use a direct hardware sound buffer (only works on stereo or headphones), may cause sounds to not play
 * **-snoforceformat**: do not set the hardware sound buffer format, may cause sounds to not play
 * **-limitvsconst**: limits the hardware vertex shader constants to 256, FPS boost on weak GPUs
-* **-NoQueuedPacketThread**: disable the net queued packet thread, use with `net_queued_packet_thread 0`, use only on Linux
-* **-threads X**: _ONLY USE THIS IF YOU HAVE 8 OR MORE THREADS_. How many extra worker threads are allowed. Set X to thread count minus four. If your value for threads is less than 4, there is no point to using `-threads`.
+* **-NoQueuedPacketThread**: disable the net queued packet thread, use with `net_queued_packet_thread 0`, use only on Linux, faster startup and less memory usage
+* **-threads X**: _ONLY USE THIS IF YOU HAVE 8 OR MORE THREADS_. How many extra worker threads are allowed. Set X to thread count minus four. If your value for threads is less than 4, there is no point to using `-threads`. More FPS and less FPS variance
 
 ## OpenGL Launch Options (Linux and macOS only)
 * **-gl_enablesamplerobjects** : use OpenGL Sampler Objects for better texture preloading (Linux only)
