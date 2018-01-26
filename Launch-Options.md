@@ -1,7 +1,7 @@
 ## DXLevel Launch Options
 **These launch options should be added to first launch, and then removed.**
 
-DXLevel Launch options are very system dependentso you will only find the best one by testing it yourself.
+DXLevel Launch options are very system dependent so you will only find the best one by testing it yourself.
 
 However, `-dxlevel 98` is your best bet and works for most people.
 
