@@ -1,5 +1,9 @@
 ## DXLevel Launch Options
-These launch options should be added to first launch, and then removed.
+**These launch options should be added to first launch, and then removed.**
+
+DXLevel Launch options are very system dependentso you will only find the best one by testing it yourself.
+
+However, `-dxlevel 98` is your best bet and works for most people.
 
 ### Windows (recommended dxlevel)
 * **-dxlevel 98**: DirectX 9Ex
@@ -43,7 +47,7 @@ These launch options should be added to first launch, and then removed.
 * **-gl_amd_pinned_memory** : use `GL_AMD_pinned_memory` for optimized buffer allocation (AMD only)
 
 ## Niche Launch Options
-* **-nouserclip**: uses software clipping instead of hardware user clip planes, FPS change depends on your driver
+* **-nouserclip**: uses software clipping instead of hardware user clip planes, FPS increase or decrease depends on your CPU+GPU
 * **-disable_d3d9_hacks** : Disables a few Source Engine hacks, FPS increase or decrease depends on system 
 * **-high**: runs TF2 with High priority, which depending on your CPU may decrease or increase performance
 * **-nosound**: disables sound, no performance boost unless your drivers are slow
