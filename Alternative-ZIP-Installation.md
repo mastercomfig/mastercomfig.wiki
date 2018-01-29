@@ -1,3 +1,7 @@
+**These instructions are for the not recommended, alternative ZIP installation.**
+
+**If you don't explicitly know you want this, use [the VPK installation](https://github.com/mastercoms/mastercomfig/blob/release/README.md#installation) instead.**
+
 Download `mastercomfig.zip` from the [latest release](https://github.com/mastercoms/tf2cfg/releases/latest) and then extract the `mastercomfig` and `mastercomfig_exec` folders to `tf/custom` after [cleaning your config](https://github.com/mastercoms/mastercomfig/blob/release/README.md#clean-up).
 
 To get to the `tf/custom`, right click Team Fortress 2 in your Steam library, click **Properties**,
