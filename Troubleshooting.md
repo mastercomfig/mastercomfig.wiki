@@ -2,6 +2,10 @@
 
 Enter `host_thread_mode 0` in console. When you're done, switch it back to `host_thread_mode 1`.
 
+## Crashing when trying to preload mods
+
+Preloading conflicts with a memory usage optimization in mastercomfig. Set `cl_always_flush_models 0`.
+
 ## Models are black unless you're very close to them
 
 Enter `mat_forcemanagedtextureintohardware 0` in console. If it is still not fixed, use `mat_mipmaptextures 0`, at a performance loss.
@@ -14,11 +18,11 @@ Official maps known to be affected: `koth_lazarus`
 
 ## TF2 crashing on a custom map
 
-If TF2 is crashing to desktop after a custom map loading / after picking a class on a custom map enter `mat_phong 1` in console. The crashes are caused by lightmapped props and phong must be enabled to allow the map to load properly. All Valve maps but rd_asteroid don't use lightmapped props. More information at [TF2Maps](https://tf2maps.net/threads/guide-prop-lightmaps.24682/).
+If TF2 is crashing to desktop after a custom map loading / after picking a class on a custom map enter `mat_phong 1` in console. The crashes are caused by lightmapped props and phong must be enabled to allow the map to load properly. All Valve maps except for `rd_asteroid` don't use lightmapped props. More information at [TF2Maps](https://tf2maps.net/threads/guide-prop-lightmaps.24682/).
 
 ## My autoexec isn't working
 
-The autoexec provided by mastercomfig is overriding your autoexec. You'll have to rename your autoexec.cfg to custom.cfg. If you are using the ZIP installation method, you will also have to uncomment exec custom in the mastercomfig_exec autoexec.
+The autoexec provided by mastercomfig is overriding your autoexec. You'll have to rename your `autoexec.cfg` to `custom.cfg`. If you are using the ZIP installation method, you will also have to uncomment `exec custom` in the mastercomfig_exec autoexec.
 
 ## Item panels are taking too long to load
 
