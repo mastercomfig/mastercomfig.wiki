@@ -13,7 +13,7 @@ These launch options may be creating an improper video mode, which is not prefer
 ## Bad CVars
 * `mat_shadowstate` : Does not exist
 * `mat_parallaxmap` : Does not exist
-* `mat_forcemanagedtextureintohardware` : There's no need to set this in the config. TF2 will determine if it is appropriate to use it or not.
+* `mat_forcemanagedtextureintohardware`/`mat_forcehardwaresync` : There's no need to set this in the config. TF2 will determine if it is appropriate to use it or not.
 * `mem_max_heapsize` : The Source Engine will determine the ideal heap size, plus this value isn't really used except in special, old software configurations
 * `datacachesize` : No need to adjust this most of the time, Source will decide the best value and if you just increase it for no reason, you'll reduce the amount of heap available for other things other than the datacache
 * `sv_forcepreload`/`cl_forcepreload` : cl_forcepreload was removed in http://www.teamfortress.com/post.php?id=19733 "Fixed two most common forms of framerate stuttering / hitching when using popular FPS configs" Need I say more?
