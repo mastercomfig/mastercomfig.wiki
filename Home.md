@@ -11,8 +11,8 @@ Here you can find additional documentation on the config and project, TF2 itself
 * [[Troubleshooting]]
 
 **OS Optimizations:**
-* [[Linux Systems]]
 * [[Windows Systems]]
+* [[Linux Systems]]
 
 **TF2 Documentation:**
 * [[Team Fortress 2 Documentation]]
