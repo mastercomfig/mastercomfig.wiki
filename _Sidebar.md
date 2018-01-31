@@ -1,6 +1,6 @@
 **Config Info:**
-* [[Launch Options]]
 * [[Presets and Addons]]
+* [[Launch Options]]
 * [[Screenshots]]
 * [[Troubleshooting]]
 
