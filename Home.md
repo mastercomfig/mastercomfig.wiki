@@ -5,8 +5,8 @@ Here you can find additional documentation on the config and project, TF2 itself
 ---
 
 **Config Info:**
-* [[Launch Options]]
 * [[Presets and Addons]]
+* [[Launch Options]]
 * [[Screenshots]]
 * [[Troubleshooting]]
 
