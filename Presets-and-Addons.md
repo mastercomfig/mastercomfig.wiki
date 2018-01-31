@@ -8,7 +8,7 @@ You should only be using one preset at a time.
 * **Mid quality preset** (midquality) - Enables graphical features missing from default without making them higher quality.
 * **Default** (default) - Disables unoptimized features and optimizes the game without making the game look bad.
 * **Competitive quality preset** (compquality) - The maximum performance you can get while enabling features that may give you an information advantage and disabling optimizations that may reduce accuracy.
-* **Competitive performance preset** (comp) - The maximum performance you can get without making the game too hard to play because of awful visual quality and glitches
+* **Competitive performance preset** (comp) - The maximum performance you can get without making the game too hard to play because of awful visual quality and glitches.
 * **Maximum performance preset** (maxperformance) - Maximum performance without caring much about visibility or possible bugs.
 * **Stripped performance preset** (stripped) - Negatively affects playability by a lot and disables very essential features in desperation for performance.
 
