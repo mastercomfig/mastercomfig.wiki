@@ -1,3 +1,16 @@
 Welcome to the mastercomfig wiki!
 
-Links to pages can be found to the right.
+**Config Info:**
+* [[Launch Options]]
+* [[Presets and Addons]]
+* [[Screenshots]]
+* [[Troubleshooting]]
+
+**OS Optimizations:**
+* [[Linux Systems]]
+* [[Windows Systems]]
+
+**TF2 Documentation:**
+* [[Team Fortress 2 Documentation]]
+* [[Misconceptions]]
+* [[Silly Launch Options]]
