@@ -5,8 +5,8 @@
 * [[Troubleshooting]]
 
 **OS Optimizations:**
-* [[Linux Systems]]
 * [[Windows Systems]]
+* [[Linux Systems]]
 
 **TF2 Documentation:**
 * [[Team Fortress 2 Documentation]]
