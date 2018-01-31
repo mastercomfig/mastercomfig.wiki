@@ -1,1 +1,1 @@
-You can find screenshots of the config on the wonderful https://cfg.tf/make/
+You can find screenshots of the config on the wonderful [cfg.tf](https://cfg.tf/make/#graphics).
