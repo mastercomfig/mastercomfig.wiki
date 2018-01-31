@@ -4,13 +4,13 @@ Presets are overrides that set alternative values for easy customization.
 
 You should only be using one preset at a time.
 
-* **Maximum quality preset** (maxquality) - Absolute maximum quality without caring about FPS too much.
+* **Maximum quality preset** (maxquality) - Absolute maximum quality without caring about performance.
 * **Mid quality preset** (midquality) - Enables graphical features missing from default without making them higher quality.
 * **Default** (default) - Disables unoptimized features and optimizes the game without making the game look bad.
-* **Competitive quality preset** (compquality) - Maximizes advantage through enabling visual effects and increasing accuracy by disabling some optimizations.
-* **Competitive performance preset** (comp) - Maximum performance without visibility issues or bugs.
+* **Competitive quality preset** (compquality) - The maximum performance you can get while enabling features that may give you an information advantage and disabling optimizations that may reduce accuracy.
+* **Competitive performance preset** (comp) - The maximum performance you can get without making the game too hard to play because of awful visual quality and glitches
 * **Maximum performance preset** (maxperformance) - Maximum performance without caring much about visibility or possible bugs.
-* **Stripped performance preset** (stripped) - Significantly reduces playability in desperation for frames.
+* **Stripped performance preset** (stripped) - Negatively affects playability by a lot and disables very essential features in desperation for performance.
 
 ## Addons
 
@@ -18,7 +18,7 @@ Addons are additional options that adjust the config and presets to suit more sp
 
 Any number of addons can be used together, unlike presets.
 
-* **Bad CPU** (badcpu) - Optimization for bad CPUs with two or less cores. Recommend to be used with the stripped performance, maximum performance or competitive performance preset. **WARNING: can potentially REDUCE performance on other CPUs!!!**
-* **Bad GPU** (badgpu) - Optimizations for weak integrated graphics chips (Intel graphics) or weak/old GPUs (lower end made before 2007). Recommend to be used with the competitive performance or maximum performance presets. **WARNING: can potentially REDUCE performance on other graphics cards!!!**
+* **Bad CPU** (badcpu) - Optimizations that generally do not affect quality for bad CPUs with two or less cores. Recommend to be used with the stripped performance, maximum performance or competitive performance preset. **WARNING: can potentially REDUCE performance on other CPUs!!!**
+* **Bad GPU** (badgpu) - Optimizations that generally do not affect quality for weak integrated graphics chips (Intel graphics) or weak/old GPUs (lower end made before 2007). Recommend to be used with the competitive performance or maximum performance presets. **WARNING: can potentially REDUCE performance on other graphics cards!!!**
 * **SSD** (ssd) - Memory and loading optimizations for when your TF2 installation is on a SSD.
 * **Transparent Viewmodels** (transparent_viewmodels) - Enables support for transparent viewmodels. Note that this does not enable transparent viewmodels, your HUD must enable them. This only allows transparent viewmodels to work.
