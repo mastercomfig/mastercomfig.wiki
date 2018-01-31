@@ -1,3 +1,5 @@
+* [[Home]]
+
 **Config Info:**
 * [[Presets and Addons]]
 * [[Launch Options]]
