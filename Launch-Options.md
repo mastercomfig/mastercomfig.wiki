@@ -31,7 +31,7 @@ However, `-dxlevel 98` is your best bet and works for most people.
 
 ## Extra Launch Options
 * **-console**: displays console on startup
-* **-r_emulate_gl**: emulates OpenGL on Windows, FPS boost on most GPUs
+* **-r_emulate_gl**: emulates OpenGL on Windows, FPS boost on most GPUs. Does not work with the ESEA client, so remove it when you want to play in ESEA matches.
 * **-nohltv**: disables SourceTV, faster startup and less memory usage but can't spectate through SourceTV
 * **-nostartupsound**: disable game music on main menu
 * **-primarysound**: always use a direct hardware sound buffer (only works on stereo or headphones), may cause sounds to not play
