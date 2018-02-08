@@ -11,3 +11,7 @@ Right click on `hl2.exe`, click Properties, go to the Compatibility tab, and the
 
 ## Use High Performance power plan
 Open Power Options and select the High Performance power plan. For AMD Ryzen users, you may have a Ryzen specific plan. Use that.
+
+## Disable Unnecessary Services
+http://www.blackviper.com/service-configurations/black-vipers-windows-10-service-configurations/
+
