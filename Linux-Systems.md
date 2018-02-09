@@ -40,17 +40,19 @@ restricted by VAC. So, do it at your own risk. I am not responsible for any VAC 
 
 ## Disabling shader compilation on start
 Although this config does allow for greater memory usage for the shader linking 
-that is run on game launch, and removes outdated shader listings, some of you
-may not want to wait at all for the shaders because your driver (Mesa) does not support
-a shader cache.
+that is run when the game launches, and removes outdated shader listings, some of you
+may not want to wait at all for the shaders to self-compile (particularly if you're running an older graphics card circa ~2009) because the driver may not allow for it.
 
-Disabling the shader linking will decrease performance and will increase
-stutters as shaders are loaded on demand, or they may not work at all.
+Disabling the shader linking **_will decrease performance_** and will increase
+stutters as shaders are loaded on demand, or in some cases, they may not work at all.
 
-However, I think for long game runs, having shader linking disabled will result in better
-performance over a long time, since useless shaders will never have to be loaded.
+However, for long game runs, having shader linking disabled will result in better
+performance over a longer period of time, since useless shaders will never have to be loaded into memory.
 
 To disable this shader process, simply make two empty files: `glbaseshaders.cfg` and `glshaders.cfg`,
-then put them in `TF2_FOLDER/tf/custom/mastercomfig`.
+then put them in `TF2_FOLDER/tf/custom/mastercomfig`. 
 
-To re-enable the shader process, delete `glshaders.cfg` and `glbaseshaders.cfg`.
+You can also disable Steams' pre-shader caching, which downloads shaders that match your hardware configuration.
+To disable this option go to `Steam > Settings > Shader Pre-Caching` and Uncheck "Enable Shader Pre-Caching".
+
+To re-enable the shader process, simply delete `glshaders.cfg` and `glbaseshaders.cfg`.
