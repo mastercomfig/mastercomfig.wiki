@@ -9,7 +9,7 @@ Try a desktop oriented kernel like [Liquorix](https://liquorix.net/) or [Zen](ht
 Use either the `performance`, `schedutil` or `ondemand` governors when playing TF2 by using `cpupower frequency-set -g performance`, for example. You can see available governors for your CPU with `cpupower frequency-info`.
 
 ## irqbalance
-Balance IRQ interrupts across multiple cores by installing the `irqbalance` package on your distro and enabling the `irqbalance` service.
+Balance IRQ interrupts across multiple cores by installing the `irqbalance` package on your distro and enabling the `irqbalance` service. This package is installed on most debian-based OS's by default, like Ubuntu and Linux Mint.
 
 ## Ananicy
 You can install `schedtool` and [Ananicy](https://github.com/Nefelim4ag/Ananicy) and enable the `ananicy` to get automatically applied ruled based process priority balancing to improve resources allocated to TF2.
@@ -18,7 +18,7 @@ You can install `schedtool` and [Ananicy](https://github.com/Nefelim4ag/Ananicy)
 
 ## Native Libraries
 
-**Warning: it is unknown whether using native libraries is safe to do due to VAC (Valve Anti-Cheat). Continue at your own risk
+**Warning: While unlikely, it is unknown whether using native libraries is safe to do due to VAC (Valve Anti-Cheat). Continue at your own risk
 of having your account VAC banned, which is a permanent, non-negotiable ban that removes access to your
 inventory and prevents you from connecting to VAC-secured servers.**
 
