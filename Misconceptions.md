@@ -13,7 +13,7 @@ These launch options may be creating an improper video mode, which is not prefer
 ## Bad CVars
 * `mat_shadowstate` : Does not exist
 * `mat_parallaxmap` : Does not exist
-* `mat_reducefillrate 1` : Sets shader detail to low. Uses some DX 8 features which puts more load to CPU, which is bad since TF2 is already very CPU dependent and uses little GPU. Use only if you got a bad GPU. Otherwise, use `mat_reducefillrate 0`, which sets shader detail to high.
+* `mat_reducefillrate 1` : Sets shader detail to low. Uses some DX8 features which puts more load to CPU, which is bad since TF2 is already very CPU dependent and uses little GPU. Use only if you got a bad GPU. Otherwise, use `mat_reducefillrate 0`, which sets shader detail to high.
 * `mat_forcemanagedtextureintohardware`/`mat_forcehardwaresync` : There's no need to set this in the config. TF2 will determine if it is appropriate to use it or not.
 * `mem_max_heapsize` : The Source Engine will determine the ideal heap size, plus this value isn't really used except in special, old software configurations
 * `datacachesize` : No need to adjust this most of the time, Source will decide the best value and if you just increase it for no reason, you'll reduce the amount of heap available for other things other than the datacache
