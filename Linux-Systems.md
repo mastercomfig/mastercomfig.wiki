@@ -52,7 +52,7 @@ performance over a longer period of time, since useless shaders will never have 
 To disable this shader process, simply make two empty files: `glbaseshaders.cfg` and `glshaders.cfg`,
 then put them in `TF2_FOLDER/tf/custom/mastercomfig`. 
 
-You can also disable Steams' pre-shader caching, which downloads shaders that match your hardware configuration.
+You can also disable Steams' shader pre-caching, which downloads shaders that match your hardware configuration.
 To disable this option go to `Steam > Settings > Shader Pre-Caching` and Uncheck "Enable Shader Pre-Caching".
 
 To re-enable the shader process, simply delete `glshaders.cfg` and `glbaseshaders.cfg`.
