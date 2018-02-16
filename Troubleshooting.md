@@ -2,6 +2,10 @@
 
 Enter `host_thread_mode 0` in console. When you're done, switch it back to `host_thread_mode 1`.
 
+## TF2 exits on startup
+
+This is due a bug from a recent update that causes `mat_antialias` to crash the game when run on startup. Remove `mat_antialias` from your custom.cfg if you have it, remove `-dxlevel` from your launch options and remove any line with `mat_antialias` in your `tf/cfg/config.cfg` file.
+
 ## Crashing when trying to preload mods
 
 Preloading conflicts with a memory usage optimization in mastercomfig. Set `cl_always_flush_models 0`.
