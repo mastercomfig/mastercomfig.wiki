@@ -39,6 +39,7 @@ However, `-dxlevel 98` is your best bet and works for most people.
 * **-limitvsconst**: limits the hardware vertex shader constants to 256, FPS boost on weak GPUs
 * **-NoQueuedPacketThread**: disable the net queued packet thread, use with `net_queued_packet_thread 0`, use only on Linux, faster startup and less memory usage
 * **-threads X**: _ONLY USE THIS IF YOU HAVE 8 OR MORE THREADS_. How many extra worker threads are allowed. Set X to thread count minus four. If your value for threads is less than 4, there is no point to using `-threads`. More FPS and less FPS variance
+* **-freq x**: forces your refresh rate for when TF2 does not automatically detect it. for example, if you have a 144Hz monitor, x would be 144.
 
 ## OpenGL Launch Options (Linux and macOS only)
 * **-gl_enablesamplerobjects** : use OpenGL Sampler Objects for better texture preloading (Linux only)
