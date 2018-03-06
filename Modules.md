@@ -1,0 +1,36 @@
+Modules are groups of related commands with specific values for a certain use case or quality level.
+
+Modules are used in presets to set quality levels and can also be used in your `custom.cfg` to customize your config easily without searching for individual console variable values. Since they act like normal commands, they can also be used in console to easily change game settings.
+
+## Network modules
+
+### Packet rate
+
+Controls how fast you send and receive from the server.
+
+* **`packet_rate_congestion`**: A lower packet rate for congested network, usually WiFI
+* **`packet_rate_standard`**: The standard 66 packet rate which is the maximum for all normal servers.
+* **`packet_rate_high`**: A higher 133 packet rate for modded servers with a high tickrate.
+
+### Snapshots
+
+Controls how reliable to consider the snapshots you receive from the server to apply client side smoothing between snapshot receives.
+
+* **`snapshots_unreliable`**: Heavily protects against packet loss by using every 3rd snapshot
+* **`snapshots_safe`**: Safest option with minimal snapshot delay by using every other snapshot
+* **`snapshots_balanced`**: Even less snapshot delay with unreliable snapshot fallback to prevent infrequent packet loss issues
+* **`snapshots_lan`**: Very reliant on snapshots by using every snapshot, but has the least delay. Only use on LAN.
+
+### Packet size
+
+Controls how big packets are and how they are split up/compressed
+
+* **`packet_size_conservative`**: Uses a smaller, safe packet size that should be able to be processed by most routers, even lower end ones
+* **`packet_size_lowend`**: Uses big single packets while avoiding compression unless needed to avoid splitting up packets. This minimizes computations done on packets before sending.
+* **`packet_size_minimal`**: This minimizes data usage by aggressively compressing packets and avoiding splitting packets (which have more data size overhead than a single packet).
+* **`packet_size_balanced`**: Uses a reasonably large packet size limit that should work with most routers except the lowest end ones.
+* **`packet_size_large`**: Uses big single packets with no compression for high end, fast (100Mbps+ upload) connections
+
+### Upload
+
+Controls how fast packets are sent to the server
