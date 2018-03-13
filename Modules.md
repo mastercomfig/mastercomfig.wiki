@@ -33,4 +33,17 @@ Controls how big packets are and how they are split up/compressed
 
 ### Upload
 
-Controls how fast packets are sent to the server
+Controls how fast packets are sent to the server.
+
+Measure your upload speed at [speedtest.net](http://www.speedtest.net/). Take around 80% of that. The highest-valued preset below that 80% value is your safest bet.
+
+E.g. for 1.6Mbps upload speed: 80% of 1.6Mbps is 1.28Mbps. The highest preset below 1.28Mbps is **`upload=.7Mbps`**.
+
+* **`upload=0.7Mbps`**
+* **`upload=1.57Mbps`**: default
+* **`upload=6.2Mbps`**
+* **`upload=8.4Mbps`**
+* **`upload~10Mbps`**
+* **`upload~100Mbps`**
+* **`upload~1Gbps`**
+* **`upload~10Gbps`**
