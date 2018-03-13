@@ -69,3 +69,10 @@ Controls lighting fidelity: dynamic lights, how detailed lighting is, phong, rim
 * **`lighting_high`**: Some dynamic lights. Detailed lighting. No averaging or lightwarps.
 * **`lighting_very_high`**: Some dynamic lights. Detailed lighting.
 * **`lighting_ultra`**: A lot of dynamic lights. Extremely detailed lighting. Extra ambient boost.
+
+### Shadows
+
+Controls shadow quality.
+
+* **``**:
+* **``**:
