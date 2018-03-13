@@ -57,3 +57,15 @@ Controls how detailed objects are and how decorations fade in.
 * **`lod_medium`**: Low object detail. Decorations fade in gradually.
 * **`lod_medium_high`**: Medium object detail. Decorations fade in gradually.
 * **`lod_high `**: Forces high object detail independent of distance. Decorations fade out only when very far away.
+
+### Lighting
+
+Controls lighting fidelity: dynamic lights, how detailed lighting is, phong, rimlights, light averaging, lightwarps, and ambient boost.
+
+* **`lighting_very_low`**: No dynamic lights. Very undetailed lighting. No averaging, lightwarps, phong, rimlights or ambient boost.
+* **`lighting_low`**: No dynamic lights. Undetailed lighting. No averaging, lightwarps, phong, rimlights or ambient boost.
+* **`lighting_medium`**: No dynamic lights. No averaging, lightwarps, phong, rimlights or ambient boost.
+* **`lighting_medium_high`**: No dynamic lights. No averaging or lightwarps.
+* **`lighting_high`**: Some dynamic lights. Detailed lighting. No averaging or lightwarps.
+* **`lighting_very_high`**: Some dynamic lights. Detailed lighting.
+* **`lighting_ultra`**: A lot of dynamic lights. Extremely detailed lighting. Extra ambient boost.
