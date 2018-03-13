@@ -73,3 +73,11 @@ Controls lighting fidelity: dynamic lights, how detailed lighting is, phong, rim
 ### Shadows
 
 Controls shadow quality.
+
+* **`shadows_off`**: No shadows.
+* **`shadows_very_low`**: Up to 12 blob shadows.
+* **`shadows_low`**: Up to 18 blob shadows.
+* **`shadows_medium`**: Up to 18 proper shadows.
+* **`shadows_medium_high`**: Up to 18 Proper shadows with perfect clipping.
+* **`shadows_high`**: Up to 18 pretty high resolution shadows.
+* **`shadows_ultra`**: Up to 32 pretty extreme resoultion shadows.
