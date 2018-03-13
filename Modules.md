@@ -47,3 +47,13 @@ E.g. for 1.6Mbps upload speed: 80% of 1.6Mbps is 1.28Mbps. The highest preset be
 * **`upload~100Mbps`**
 * **`upload~1Gbps`**
 * **`upload~10Gbps`**
+
+### Level of detail
+
+Controls how detailed objects are and how decorations fade in.
+
+* **`lod_very_low`**: Low object detail. Decorations are never drawn.
+* **`lod_low`**: Low object detail. Decorations pop in quickly.
+* **`lod_medium`**: Low object detail. Decorations fade in gradually.
+* **`lod_medium_high`**: Medium object detail. Decorations fade in gradually.
+* **`lod_high `**: Forces high object detail independent of distance. Decorations fade out only when very far away.
