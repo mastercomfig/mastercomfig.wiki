@@ -73,6 +73,3 @@ Controls lighting fidelity: dynamic lights, how detailed lighting is, phong, rim
 ### Shadows
 
 Controls shadow quality.
-
-* **``**:
-* **``**:
