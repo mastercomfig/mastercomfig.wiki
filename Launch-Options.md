@@ -14,7 +14,7 @@ However, `-dxlevel 98` is your best bet and works for most people.
 * **-dxlevel 100**: DirectX 9Ex (max settings allowed, no GPU feature support checking)
 
 ### Windows (low-end dxlevels)
-These should only be beneficial on low end machines. DirectX 9 takes better advantage of your hardware (especially your GPU) and has more modern optimizations not available on DirectX 8
+These should only be beneficial on low end machines. DirectX 9 takes better advantage of your hardware (especially your GPU) and has more modern optimizations not available on DirectX 8.
 
 * **-dxlevel 81**: DirectX 8 with a few extra graphics features
 * **-dxlevel 80**: DirectX 8 rendering pathway
