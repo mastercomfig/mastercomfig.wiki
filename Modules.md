@@ -45,7 +45,7 @@ E.g. for 1.6Mbps upload speed: 80% of 1.6Mbps is 1.28Mbps. The highest preset be
 * **`upload=8.4Mbps`**
 * **`upload~10Mbps`**
 * **`upload~100Mbps`**
-* **`upload~1GMbps`**
+* **`upload~1Gbps`**
 * **`upload~10Gbps`**
 
 ### Level of detail
