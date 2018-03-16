@@ -6,6 +6,24 @@ Enter `host_thread_mode 0` in console. When you're done, switch it back to `host
 
 This is due a bug from a recent update that causes `mat_antialias` to crash the game when run on startup. Remove `mat_antialias` from your custom.cfg if you have it, remove `-dxlevel` from your launch options and remove any line with `mat_antialias` in your `tf/cfg/config.cfg` file.
 
+## Animation and/or model mods not working
+
+If you are trying to use this sort of mod and preload it to bypass `sv_pure`, people have found async disk loading to be incompatible with preloading, so you'll have to add this to your `custom.cfg`:
+
+```c
+mod_load_anims_async 0
+mod_load_mesh_async 0
+mod_load_vcollide_async 0
+```
+
+## yttrium's viewmodels not preloading
+
+If you yttrium's viewmodels, the installer adds a preload command to your `autoexec.cfg`. However, since mastercomfig doesn't use your `autoexec.cfg`, you'll have to add this to your `custom.cfg`:
+
+```c
+map_background preload_room; wait 10; disconnect
+```
+
 ## Crashing when trying to preload mods
 
 Preloading conflicts with a memory usage optimization in mastercomfig. Set `cl_always_flush_models 0`.
