@@ -4,7 +4,7 @@ Presets are overrides that set alternative values for easy customization.
 
 You should only be using one preset at a time. However, you can use multiple preset VPKs for fast switching between presets. Just rename the preset you'd like to be the default preset you startup with to have a `01-` prefixing the file name. For example `01-mastercomfig-comp.vpk`.
 
-Then, to switch to for example, `maxquality` when you also have `mastercomfig-maxquality.vpk` installed, just run `exec presets/maxquality` in console. It is recommended to do this on the main menu for max stability.
+Then, to switch to for example, `maxquality` when you also have `mastercomfig-maxquality.vpk` installed, just run `exec presets/maxquality` in console. It is recommended to do this on the main menu for max stability. Note that this will not apply some preset changes that aren't in cfg files, like extra model rules and dxsupport console variables.
 
 * **Maximum quality preset** (maxquality) - Absolute maximum quality without caring about performance.
 * **Mid quality preset** (midquality) - Enables graphical features missing from default without making them higher quality.
