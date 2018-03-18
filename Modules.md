@@ -35,18 +35,9 @@ Controls how big packets are and how they are split up/compressed
 
 Controls how fast packets are sent to the server.
 
-Measure your upload speed at [speedtest.net](http://www.speedtest.net/). Take around 80% of that. The highest-valued preset below that 80% value is your safest bet.
+Measure your upload speed at [speedtest.net](https://beta.speedtest.net/).
 
-E.g. for 1.6Mbps upload speed: 80% of 1.6Mbps is 1.28Mbps. The highest preset below 1.28Mbps is **`upload=.7Mbps`**.
-
-* **`upload=0.7Mbps`**
-* **`upload=1.57Mbps`**: default
-* **`upload=6.2Mbps`**
-* **`upload=8.4Mbps`**
-* **`upload~10Mbps`**
-* **`upload~100Mbps`**
-* **`upload~1Gbps`**
-* **`upload~10Gbps`**
+## Rendering modules
 
 ### Level of detail
 
@@ -81,3 +72,85 @@ Controls shadow quality.
 * **`shadows_medium_high`**: Up to 18 Proper shadows with perfect clipping.
 * **`shadows_high`**: Up to 18 pretty high resolution shadows.
 * **`shadows_ultra`**: Up to 32 pretty extreme resoultion shadows.
+
+### Effects
+
+Controls weapon and other miscellaneous effects
+
+* **`effects_very_low`**: disables shell casing ejection, disables muzzle flashes, minimizes bullet tracers, disables water splashes, disables collision checking of some effects,
+* **`effects_low`**: disables shell casing ejection, disables muzzle flashes, shows first person tracers, disables water splashes, optimizes collision checking of some effects
+* **`effects_medium`**: disables shell casing ejection, disables muzzle flashes, shows first person tracers, enables water splashes, optimizes collision checking of some effects
+* **`effects_medium_high`**: disables shell casing ejection, enables muzzle flashes, shows first person bullet tracers and makes bullet tracers thicker, enables water splashes, optimizes collision checking of some effects
+* **`effects_high`**: enables shell casing ejection, enables muzzle flashes, shows first person bullet tracers and makes bullet tracers thicker, enables water splashes, optimizes collision checking of some effects
+* **``**: 
+* **``**: enables shell casing ejection, enables muzzle flashes, shows first person bullet tracers and makes bullet tracers thicker, enables water splashes, does very accurate collision checking of some effects
+
+### Water
+
+Controls water reflections
+
+* **`water_very_low`**: Makes water black
+* **`water_low`**: Makes water solid
+* **`water_medium`**: Uses standard water with no reflections. Fades out to low quality solid/black water at reasonable ranges.
+* **`water_medium_high`**: Uses standard water with basic reflections. Fades out to low quality solid/black water at reasonable ranges.
+* **`water_high`**: Uses standard water with all reflections. Fades out to low quality solid/black water at reasonable ranges.
+* **`water_very_high`**: Uses high quality water with all reflections. Fades out to low quality solid/black water at reasonable ranges.
+* **`water_ultra`**: Uses high quality water with all reflections. Never fades out to low quality water.
+
+### Particles
+
+Controls particle effects
+
+* **`particles_very_low`**: Collapses particles (including bullet tracers) together, makes flames invisible on every other flame stream, disables weather particles, reduces particle density, disables bullet impact flecks
+* **`particles_low`**: Disables weather particles, reduces particle density, disables bullet impact flecks
+* **`particles_medium`**: Disables weather particles, reduces particle density, enables bullet impact flecks
+* **`particles_high`**: Enables weather particles, uses full particle density, enables bullet impact flecks
+* **`particles_ultra`**: Enables weather particles, uses full particle density, enables the new bullet impact effects system, enables bullet impact flecks
+
+### General Post Processing
+
+Controls standard post processing effects
+
+* **`post_processing_off`**: No post processing
+* **`post_processing_low`**: Enables basic color correction
+* **`post_processing_medium`**: Enables color correction on entities as well
+* **`post_processing_medium_high`**: Enables LDR bloom
+* **`post_processing_high`**: Enables HDR and bloom
+* **`post_processing_ultra`**: Enables HDR, bloom and does post processing in multiple passes
+
+### Pyrovision
+
+Controls pyrovision visual effects
+
+* **`pyrovision_low`**: Disables pyrovision vignette and skybox SSAO depth of field
+* **`pyrovision_medium`**: Enables static pyrovision vignette
+* **`pyrovision_high`**: Enables skybox SSAO depth of field, dynamic pyrovision vignette
+
+### Motion blur
+
+Controls blurring effect from rotation and movement
+
+* **`motion_blur_off`**: Turns off motion blur
+* **`motion_blur_low`**: Turns on motion blur but reduces it significantly
+* **`motion_blur_low`**: Motion blur fully enabled
+
+### Antialiasing
+
+Controls additional antialiasing passes (CSAA and software AA)
+
+* **`aa_off`**: Turns off antialiasing
+* **`aa_medium`**: 2x CSAA, enhanced fence and grass antialiasing, HUD software antialiasing
+* **`aa_high`**: 4x CSAA, enhanced fence and grass antialiasing, HUD and game software antialiasing
+
+Note that to control the main game antialiasing (MSAA), you will have to use `mat_antialias 1/2/4/8/16` (choose one of those numbers).
+
+### Texture filtering
+
+Controls texture smoothing/filtering
+
+* **`texture_filter_bilinear`**: Bilinear filtering
+* **`texture_filter_trilinear`**: Trilinear filtering
+* **`texture_filter_aniso2x`**: Anisotropic filtering 2x
+* **`texture_filter_aniso4x`**: Anisotropic filtering 4x
+* **`texture_filter_aniso8x`**: Anisotropic filtering 8x
+* **`texture_filter_aniso16x`**: Anisotropic filtering 16x
