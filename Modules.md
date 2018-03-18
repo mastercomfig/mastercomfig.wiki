@@ -4,7 +4,7 @@ Modules are used in presets to set quality levels and can also be used in your `
 
 # Navigation
 
-* [Packet rate](#Packet-rate)
+* [Packet rate](#packet-rate)
 
 ## Network modules
 
