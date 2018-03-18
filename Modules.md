@@ -8,7 +8,7 @@ Modules are used in presets to set quality levels and can also be used in your `
    * [Packet rate](#packet-rate)
    * [Snapshots](#snapshots)
    * [Packet size](#packet-size)
-   * [Upload](#upload)
+   * [Upload rate](#upload)
    * [Downloads](#downloads)
 * [Rendering modules](#rendering-modules)
    * [Level of detail](#level-of-detail)
