@@ -2,7 +2,7 @@ Modules are groups of related commands with specific values for a certain use ca
 
 Modules are used in presets to set quality levels and can also be used in your `custom.cfg` to customize your config easily without searching for individual console variable values. Since they act like normal commands, they can also be used in console to easily change game settings.
 
-# Navigation
+## Navigation
 
 * [Packet rate](#packet-rate)
 
@@ -295,9 +295,9 @@ Controls ropes for Mannpower grappling hook and decorations in maps
 * **`ropes_high`**: Ropes with smoothing and basic subdivisions
 * **`ropes_ultra`**: Ropes with max smoothing, increased subdivisions, collision checks and wind simulation
 
-## HUD
+## HUD modules
 
-## Player model
+### Player model
 
 Toggle the live 3D player model in the corner of your screen
 
@@ -327,7 +327,7 @@ Toggle the live 3D player model in the corner of your screen
 * **`xrays_low`**: Enable xray labels for players
 * **`xrays_low`**: Enable labels for players and outline for players and objective
 
-### Sounds
+## Sound modules
 
 * **`sound_low`**: Disable sound volume mixing, very low quality sound spatialization and positional effects, delays spatialization
 * **`sound_medium`**: Enables sound volume mixing, only basic sound spatialization and positional effects enabled, slightly delays spatialization
