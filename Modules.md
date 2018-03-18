@@ -2,6 +2,10 @@ Modules are groups of related commands with specific values for a certain use ca
 
 Modules are used in presets to set quality levels and can also be used in your `custom.cfg` to customize your config easily without searching for individual console variable values. Since they act like normal commands, they can also be used in console to easily change game settings.
 
+# Navigation
+
+* [Packet rate](#Packet-rate)
+
 ## Network modules
 
 ### Packet rate
@@ -37,6 +41,15 @@ Controls how fast packets are sent to the server.
 
 Measure your upload speed at [speedtest.net](https://beta.speedtest.net/).
 
+Then [generate](https://mastercoms.github.io/mastercomfig/upload) your upload speed module.
+
+### Downloads
+
+* **`download_all`**: Download all custom files from servers
+* **`download_nosounds`**: Download everything but sounds from servers
+* **`download_mapsonly`**: Download only maps from servers
+* **`download_none`**: Download no custom files from servers
+
 ## Rendering modules
 
 ### Level of detail
@@ -53,8 +66,8 @@ Controls how detailed objects are and how decorations fade in.
 
 Controls lighting fidelity: dynamic lights, how detailed lighting is, phong, rimlights, light averaging, lightwarps, and ambient boost.
 
-* **`lighting_very_low`**: No dynamic lights. Very undetailed lighting. No averaging, lightwarps, phong, rimlights or ambient boost.
-* **`lighting_low`**: No dynamic lights. Undetailed lighting. No averaging, lightwarps, phong, rimlights or ambient boost.
+* **`lighting_very_low`**: No dynamic lights. Very undetailed, blocky lighting. No averaging, lightwarps, phong, rimlights or ambient boost
+* **`lighting_low`**: No dynamic lights. Undetailed, blocky lighting. No averaging, lightwarps, phong, rimlights or ambient boost.
 * **`lighting_medium`**: No dynamic lights. No averaging, lightwarps, phong, rimlights or ambient boost.
 * **`lighting_medium_high`**: No dynamic lights. No averaging or lightwarps.
 * **`lighting_high`**: Some dynamic lights. Detailed lighting. No averaging or lightwarps.
@@ -142,7 +155,7 @@ Controls additional antialiasing passes (CSAA and software AA)
 * **`aa_medium`**: 2x CSAA, enhanced fence and grass antialiasing, HUD software antialiasing
 * **`aa_high`**: 4x CSAA, enhanced fence and grass antialiasing, HUD and game software antialiasing
 
-Note that to control the main game antialiasing (MSAA), you will have to use `mat_antialias 1/2/4/8/16` (choose one of those numbers).
+Note that to control the main game antialiasing (MSAA), you will have to use `mat_antialias 1/2/4/8/16; mat_disable_ps_patch 0` (choose one of those numbers for `mat_antialias`).
 
 ### Texture filtering
 
@@ -154,3 +167,172 @@ Controls texture smoothing/filtering
 * **`texture_filter_aniso4x`**: Anisotropic filtering 4x
 * **`texture_filter_aniso8x`**: Anisotropic filtering 8x
 * **`texture_filter_aniso16x`**: Anisotropic filtering 16x
+
+### Characters
+
+Adjust characters
+
+* **`characters_very_low`**: Disables facial animations, no eyes or teeth
+* **`characters_low`**: Disables facial animationa, enables eyes, disables teeth, disables eye movement and blinking
+* **`characters_medium`**: Enables facial animations, enables eyes and teeth, disables eye movement and blinking, disables enhanced lip sync
+* **`characters_medium_high`**: Enables facial animations, enables eyes and teeth, enables eye movement and blinking, enables enhanced lip sync at short range
+* **`characters_high`**: Enables smooth facial animations, enables eyes and teeth, enables eye movement and blinking, enables enhanced lip sync at a slightly increased range
+* **`characters_ultra`**: Enables smooth facial animations, high quality models, enables eyes and teeth, enables eye movement and blinking, enables enhanced lip sync at all ranges
+
+### General decals
+
+Controls bullet holes and overall decal support
+
+* **`decals_off`**: Disables decals
+* **`decals_low`**: 9 max decals that hide at a medium range that can't overlap very much
+* **`decals_medium`** 96 max decals that hide at a medium range that can't overlap very much
+* **`decals_high`**: 96 max decals that hide at a far away range that can overlap much more
+* **`decals_ultra`**: 2048 max decals (engine limit) that do not hide and can overlap with practically no limit
+
+### Model decals
+
+Controls blood on hurt players and some bullet decals on props
+
+* **`decals_models_off`**: Disable model decals
+* **`decals_model_low`**: Allow up to 9 model decals
+* **`decals_model_high`**: Allow up to 32 model decals
+
+### Map decals
+
+Controls decals placed by the map author
+
+* **`decals_art_off`**: Disables map decals
+* **`decals_art_on`**: Enables map decals
+
+### Spray decals
+
+Controls decals sprayed by players
+
+* **`sprays_off`**: Completely disables sprays
+* **`sprays_on`**: Allows sprays
+
+### Gibs
+
+* **`gibs_off`**: Disables gibs
+* **`gibs_low`**: Max of 2 gib parts
+* **`gibs_medium`**: Default number of gibs
+* **`gibs_high`**: Default number of gibs, gibs can burn
+
+### Silly gibs
+
+* **`sillygibs_off`**: Normal gibs and blood
+* **`sillygibs_on`**: Birthday style low violence gibs and blood
+
+### Props
+
+Controls the rendering of various small objects
+
+* **`props_low`**: Disables client side props like bottles, disables foliage, low quality prop models
+* **`props_medium`**: Disables client side props, disables foliage, default quality prop models
+* **`props_high`**: Enables ambient lighting and decals on static props, enables a small number of client side props, enables foliage at a reasonable distance with instant pop in, default quality prop models
+* **`props_ultra`** Enables ambient lighting and decals on static props, enables a high number of client side props, enables foliage at a very high distance with fade in, max quality prop models regardless of distance
+
+### Ragdolls
+
+Control physics simulation and fading for bodies that spawn on death
+
+* **`ragdolls_off`**: Disables ragdolls
+* **`ragdolls_medium`**: Enables standard ragdolls
+* **`ragdolls_high`**: Enables ragdolls with collisions with a high fade out time
+
+### 3D sky
+
+Controls the enhanced 3D skybox enabled in most maps
+
+* **`3dsky_off`**: Disables 3D sky
+* **`3dsky_on`**: Enables 3D sky
+
+### Jigglebones
+
+Controls cloth and joint physics on some items like the fish and skull bat
+
+* **`jigglebones_off`**: Always disable jigglebones
+* **`jigglebones_low`**: Disable jigglebones only if the framerate is below 67FPS
+* **`jigglebones_high`**: Never disable jigglebones
+
+### Texture quality
+
+Controls texture quality
+
+* **`textures_very_low`**: Low texture quality, blocky textures
+* **`textures_low`**: Low texture quality
+* **`textures_medium`**: Medium texture quality
+* **`textures_high`**: High texture quality
+* **`textures_very_high`**: Very high texture quality
+
+### Texture blending
+
+Controls if textures blend together
+
+* **`texture_blending_off`**: Disables texture blending
+* **`texture_blending_on`**: Enables texture blending
+
+### Bumpmaps
+
+Controls bumpmapping on textures
+
+* **`bumpmap_off`**: Disables bumpmapping
+* **`bumpmap_on`**: Enables bumpmapping
+
+### Specular
+
+Control specular on textures
+
+* **`specular_off`**: Disables specular
+* **`specular_on`**: Enables specular
+
+### Ropes
+
+Controls ropes for Mannpower grappling hook and decorations in maps
+
+* **`ropes_off`**: Disables ropes
+* **`ropes_low`**: Basic ropes
+* **`ropes_high`**: Ropes with smoothing and basic subdivisions
+* **`ropes_ultra`**: Ropes with max smoothing, increased subdivisions, collision checks and wind simulation
+
+## HUD
+
+## Player model
+
+Toggle the live 3D player model in the corner of your screen
+
+* **`hud_player_model_off`**: Disables the player model
+* **`hud_player_model_on`**: Enables the player model
+
+### Messages
+
+* **`messages_disable`**: Disables all text messages
+* **`messages_userchat`**: Only displays user generated messages
+* **`messages_enable`**: Enables all text messages
+
+### Killfeed
+
+* **`killfeed_off`**: Disables killfeed
+* **`killfeed_on`**: Enables killfeed
+
+### Killstreaks
+
+* **`killstreaks_off`**: Disable killstreak banner
+* **`killstreaks_low`**: Enables killstreak solid banner
+* **`killstreaks_high`**: Enables killstreak translucent banner
+
+### Xrays
+
+* **`xrays_off`**: Completely disable xrays
+* **`xrays_low`**: Enable xray labels for players
+* **`xrays_low`**: Enable labels for players and outline for players and objective
+
+### Sounds
+
+* **`sound_low`**: Disable sound volume mixing, very low quality sound spatialization and positional effects, delays spatialization
+* **`sound_medium`**: Enables sound volume mixing, only basic sound spatialization and positional effects enabled, slightly delays spatialization
+* **`sound_high`**: Enables sound volume mixing, enables all sound spatialization and positional effects, slightly delays spatialization
+* **`sound_very_high`** Enables sound volume mixing, enables all sound spatialization and positional effects, immediately spatializes and traces sounds, enables pitch smoothing
+* **`sound_ultra`**: Enables sound volume mixing, enables enhanced sound spatialization and positional effects, immediately spatializes and traces sounds, enables pitch smoothing
+
+Note that on `maxperformance` and `stripped` presets, spatialization and positional effects (called [DSP](https://developer.valvesoftware.com/wiki/DSP) in the Source Engine) are completely disabled.
