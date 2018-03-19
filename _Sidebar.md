@@ -3,6 +3,7 @@
 **Config Info:**
 * [[Presets and Addons]]
 * [[Launch Options]]
+* [[Modules]]
 * [[Screenshots]]
 * [[Troubleshooting]]
 
