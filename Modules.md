@@ -149,6 +149,8 @@ Controls water reflections
 * **`water_very_high`**: Uses high quality water with all reflections. Fades out to low quality solid/black water at reasonable ranges.
 * **`water_ultra`**: Uses high quality water with all reflections. Never fades out to low quality water.
 
+Keep in mind that you must add your preferred `r_cheapwaterstart` and `r_cheapwaterend` settings to your class configs if they are different from your preset, or else they will be overridden.
+
 ### Particles
 
 Controls particle effects
@@ -270,6 +272,8 @@ Controls the rendering of various small objects
 * **`props_medium`**: Disables client side props, disables foliage, default quality prop models
 * **`props_high`**: Enables ambient lighting and decals on static props, enables a small number of client side props, enables foliage at a reasonable distance with instant pop in, default quality prop models
 * **`props_ultra`** Enables ambient lighting and decals on static props, enables a high number of client side props, enables foliage at a very high distance with fade in, max quality prop models regardless of distance
+
+Keep in mind that you must add your preferred `cl_detaildist` and `cl_detailfade` settings to your class configs if they are different from your preset, or else they will be overridden.
 
 ### Ragdolls
 
