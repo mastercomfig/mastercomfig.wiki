@@ -184,7 +184,7 @@ Controls blurring effect from rotation and movement
 
 * **`motion_blur_off`**: Turns off motion blur
 * **`motion_blur_low`**: Turns on motion blur but reduces it significantly
-* **`motion_blur_low`**: Motion blur fully enabled
+* **`motion_blur_high`**: Motion blur fully enabled
 
 ### Antialiasing
 
