@@ -14,6 +14,8 @@ Then, to switch to for example, `maxquality` when you also have `mastercomfig-ma
 * **Maximum performance preset** (maxperformance) - Maximum performance without caring much about visibility or possible bugs.
 * **Stripped performance preset** (stripped) - Negatively affects playability by a lot and disables very essential features in desperation for performance.
 
+There is also a special custom preset available for download which skips setting any modules that affect quality, so you can directly specify everything in your `custom.cfg`.
+
 ## Addons
 
 Addons are additional options that adjust the config and presets to suit more specific or niche use cases.
