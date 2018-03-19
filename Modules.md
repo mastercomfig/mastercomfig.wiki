@@ -1,6 +1,6 @@
 Modules are groups of related commands with specific values for a certain use case or quality level.
 
-Modules are used in presets to set quality levels and can also be used in your `custom.cfg` to customize your config easily without searching for individual console variable values. Since they act like normal commands, they can also be used in console to easily change game settings.
+Modules are [used in presets](https://github.com/mastercoms/mastercomfig/tree/release/config/mastercomfig/cfg/presets) to set quality levels and can also be used in your `custom.cfg` to customize your config easily without searching for individual console variable values. Since they act like normal commands, they can also be used in console to easily change game settings.
 
 ## Navigation
 
