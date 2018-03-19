@@ -9,8 +9,8 @@ However, `-dxlevel 98` is your best bet and works for most people.
 * **-dxlevel 98**: DirectX 9Ex
 
 ### Windows (alternative dxlevels)
-* **-dxlevel 90**: Shader Model 2
 * **-dxlevel 95**: Shader Model 3
+* **-dxlevel 90**: Shader Model 2
 * **-dxlevel 100**: DirectX 9Ex (max settings allowed, no GPU feature support checking)
 
 ### Windows (low-end dxlevels)
