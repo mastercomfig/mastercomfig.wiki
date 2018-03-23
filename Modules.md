@@ -214,7 +214,7 @@ Controls texture smoothing/filtering
 Adjust characters
 
 * **`characters_very_low`**: Disables facial animations, no eyes or teeth
-* **`characters_low`**: Disables facial animationa, enables eyes, disables teeth, disables eye movement and blinking
+* **`characters_low`**: Disables facial animations, enables eyes, disables teeth, disables eye movement and blinking
 * **`characters_medium`**: Enables facial animations, enables eyes and teeth, disables eye movement and blinking, disables enhanced lip sync
 * **`characters_medium_high`**: Enables facial animations, enables eyes and teeth, enables eye movement and blinking, enables enhanced lip sync at short range
 * **`characters_high`**: Enables smooth facial animations, enables eyes and teeth, enables eye movement and blinking, enables enhanced lip sync at a slightly increased range
