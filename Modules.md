@@ -368,7 +368,7 @@ Toggle the live 3D player model in the corner of your screen
 
 * **`xrays_off`**: Completely disable xrays
 * **`xrays_low`**: Enable xray labels for players
-* **`xrays_low`**: Enable labels for players and outline for players and objective
+* **`xrays_high`**: Enable labels for players and outline for players and objective
 
 ## Sound modules
 
