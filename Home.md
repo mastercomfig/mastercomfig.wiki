@@ -2,7 +2,7 @@ Welcome to the mastercomfig wiki!
 
 Here you can find additional documentation on the config and project, TF2 itself as well as optimizations for your operating system.
 
----
+***
 
 **Config Info:**
 * [[Presets and Addons]]
@@ -10,6 +10,7 @@ Here you can find additional documentation on the config and project, TF2 itself
 * [[Modules]]
 * [[Screenshots]]
 * [[Troubleshooting]]
+* [[List of custom.cfgs]]
 
 **OS Optimizations:**
 * [[Windows Systems]]
