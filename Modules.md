@@ -21,7 +21,7 @@ Modules are [used in presets](https://github.com/mastercoms/mastercomfig/tree/re
    * [Pyrovision](#pyrovision)
    * [Motion blur](#motion-blur)
    * [Antialiasing](#antialiasing)
-   * [MS Antialiasing](#ms-antialiasing]
+   * [MSAA Antialiasing](#msaa-antialiasing)
    * [Texture filtering](#texture-filtering)
    * [Characters](#characters)
    * [General decals](#general-decals)
