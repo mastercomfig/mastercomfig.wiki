@@ -21,6 +21,7 @@ Modules are [used in presets](https://github.com/mastercoms/mastercomfig/tree/re
    * [Pyrovision](#pyrovision)
    * [Motion blur](#motion-blur)
    * [Antialiasing](#antialiasing)
+   * [MS Antialiasing](#ms-antialiasing]
    * [Texture filtering](#texture-filtering)
    * [Characters](#characters)
    * [General decals](#general-decals)
@@ -192,11 +193,19 @@ Controls blurring effect from rotation and movement
 
 Controls additional antialiasing passes (CSAA and software AA)
 
-* **`aa_off`**: Turns off antialiasing
+* **`aa_off`**: Turns off additional antialiasing
 * **`aa_medium`**: 2x CSAA, enhanced fence and grass antialiasing, HUD software antialiasing
 * **`aa_high`**: 4x CSAA, enhanced fence and grass antialiasing, HUD and game software antialiasing
 
-Note that to control the main game antialiasing (MSAA), you will have to use `mat_antialias 1/2/4/8/16; mat_disable_ps_patch 0` (choose one of those numbers for `mat_antialias`).
+### MSAA Antialiasing
+
+Controls the main hardware based MSAA antialiasing
+
+* **`aa_msaa_off`**: Turns off MSAA
+* **`aa_msaa_2x`**: MSAA 2x
+* **`aa_msaa_4x`**: MSAA 4x
+* **`aa_msaa_8x`**: MSAA 8x
+* **`aa_msaa_16x`**: MSAA 16x
 
 ### Texture filtering
 
