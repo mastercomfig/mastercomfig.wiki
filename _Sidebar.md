@@ -6,6 +6,7 @@
 * [[Modules]]
 * [[Screenshots]]
 * [[Troubleshooting]]
+* [[List of custom.cfgs]]
 
 **OS Optimizations:**
 * [[Windows Systems]]
