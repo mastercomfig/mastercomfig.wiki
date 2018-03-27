@@ -10,7 +10,7 @@ Here you can find additional documentation on the config and project, TF2 itself
 * [[Modules]]
 * [[Screenshots]]
 * [[Troubleshooting]]
-* [[List of custom.cfgs]]
+* [[List of custom configs]]
 
 **OS Optimizations:**
 * [[Windows Systems]]
