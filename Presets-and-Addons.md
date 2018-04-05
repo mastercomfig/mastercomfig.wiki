@@ -7,7 +7,7 @@ You should only be using one preset at a time.
 For more detailed information on what the presets set, you can check what [modules](https://github.com/mastercoms/mastercomfig/wiki/Modules) are [used in the presets](https://github.com/mastercoms/mastercomfig/tree/release/config/mastercomfig/cfg/presets).
 
 * **Maximum quality preset** (maxquality) - Absolute maximum quality without caring about performance.
-* **Mid quality preset** (midquality) - Enables graphical features missing from default without making them higher quality.
+* **Mid quality preset** (midquality) - Enables graphical features missing from default without making them very high quality.
 * **Default** (default) - Disables unoptimized features and optimizes the game without making the game look bad.
 * **Competitive quality preset** (compquality) - The maximum performance you can get while enabling features that may give you an information advantage and disabling optimizations that may reduce accuracy.
 * **Competitive performance preset** (comp) - The maximum performance you can get without making the game too hard to play because of awful visual quality and glitches.
