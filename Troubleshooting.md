@@ -2,6 +2,12 @@
 
 Enter `host_thread_mode 0` in console. When you're done, switch it back to `host_thread_mode 1`.
 
+## TF2 crashes when entering a Competitive Matchmaking match
+
+This is due to the config reset feature of in-game competitive matchmaking. 
+Run `exec mm/override` in console on the main menu before you join a in-game 
+competitive match to make the config compatible with competitive matchmaking.
+
 ## TF2 exits on startup
 
 This is due a bug from a recent update that causes `mat_antialias` to crash the game when run on startup. Remove `mat_antialias` from your custom.cfg if you have it, remove `-dxlevel` from your launch options and remove any line with `mat_antialias` in your `tf/cfg/config.cfg` file.
