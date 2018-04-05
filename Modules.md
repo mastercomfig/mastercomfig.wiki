@@ -97,23 +97,23 @@ Then [generate](https://mastercoms.github.io/mastercomfig/upload) your upload sp
 
 Controls how detailed objects are and how decorations fade in.
 
-* **`lod_very_low`**: Low object detail. Decorations are never drawn.
-* **`lod_low`**: Low object detail. Decorations pop in quickly.
-* **`lod_medium`**: Low object detail. Decorations fade in gradually.
-* **`lod_medium_high`**: Medium object detail. Decorations fade in gradually.
-* **`lod_high `**: Forces high object detail independent of distance. Decorations fade out only when very far away.
+* **`lod_very_low`**: Low model detail. Decorations are never drawn.
+* **`lod_low`**: Low  model detail. Decorations pop in quickly.
+* **`lod_medium`**: Low  model detail. Decorations fade in gradually.
+* **`lod_medium_high`**: Medium  model detail. Decorations fade in gradually.
+* **`lod_high `**: Forces high model detail regardless of distance. Decorations fade out only when very far away.
 
 ### Lighting
 
 Controls lighting fidelity: dynamic lights, how detailed lighting is, phong, rimlights, light averaging, lightwarps, and ambient boost.
 
-* **`lighting_very_low`**: No dynamic lights. Very undetailed, blocky lighting. No averaging, lightwarps, phong, rimlights or ambient boost
-* **`lighting_low`**: No dynamic lights. Undetailed, blocky lighting. No averaging, lightwarps, phong, rimlights or ambient boost.
-* **`lighting_medium`**: No dynamic lights. No averaging, lightwarps, phong, rimlights or ambient boost.
-* **`lighting_medium_high`**: No dynamic lights. No averaging or lightwarps.
-* **`lighting_high`**: Some dynamic lights. Detailed lighting. No averaging or lightwarps.
+* **`lighting_very_low`**: No dynamic lights. Very inaccurate, blocky lighting. No light brightness smoothing, lightwarps, phong, rimlights or lighting brightness boost
+* **`lighting_low`**: No dynamic lights. Inaccurate, blocky lighting. No light brightness smoothing, lightwarps, phong, rimlights or lighting brightness boost.
+* **`lighting_medium`**: No dynamic lights. No light brightness smoothing, lightwarps, phong, rimlights or lighting brightness boost.
+* **`lighting_medium_high`**: No dynamic lights. No light brightness smoothing or lightwarps.
+* **`lighting_high`**: Some dynamic lights. Detailed lighting. No light brightness smoothing or lightwarps.
 * **`lighting_very_high`**: Some dynamic lights. Detailed lighting.
-* **`lighting_ultra`**: A lot of dynamic lights. Extremely detailed lighting. Extra ambient boost.
+* **`lighting_ultra`**: A lot of dynamic lights. Extremely detailed lighting. Extra lighting brightness boost.
 
 ### Shadows
 
@@ -123,9 +123,8 @@ Controls shadow quality.
 * **`shadows_very_low`**: Up to 12 blob shadows.
 * **`shadows_low`**: Up to 18 blob shadows.
 * **`shadows_medium`**: Up to 18 proper shadows.
-* **`shadows_medium_high`**: Up to 18 Proper shadows with perfect clipping.
-* **`shadows_high`**: Up to 18 pretty high resolution shadows.
-* **`shadows_ultra`**: Up to 32 pretty extreme resoultion shadows.
+* **`shadows_high`**: Up to 18 high resolution shadows.
+* **`shadows_ultra`**: Up to 32 ultra resolution shadows.
 
 ### Effects
 
@@ -149,8 +148,6 @@ Controls water reflections
 * **`water_high`**: Uses standard water with all reflections. Fades out to low quality solid/black water at reasonable ranges.
 * **`water_very_high`**: Uses high quality water with all reflections. Fades out to low quality solid/black water at reasonable ranges.
 * **`water_ultra`**: Uses high quality water with all reflections. Never fades out to low quality water.
-
-Keep in mind that you must add your preferred `r_cheapwaterstart` and `r_cheapwaterend` settings to your class configs if they are different from your preset, or else they will be overridden.
 
 ### Particles
 
