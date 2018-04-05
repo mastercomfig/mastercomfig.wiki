@@ -1,6 +1,6 @@
 ## Presets
 
-Presets are overrides that set alternative values for easy customization.
+Presets are overrides that quality levels for easy customization.
 
 You should only be using one preset at a time.
 
