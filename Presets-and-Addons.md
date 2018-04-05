@@ -22,6 +22,6 @@ Addons are additional options that adjust the config and presets to suit more sp
 
 Any number of addons can be used together, unlike presets.
 
-* **Bad CPU** (badcpu) - Optimizations that generally do not affect quality for bad CPUs with two or less threads. Recommend to be used with the stripped performance, maximum performance or competitive performance preset. **WARNING: can potentially REDUCE performance on other CPUs!!!**
 * **Bad GPU** (badgpu) - Optimizations that generally do not affect quality for weak integrated graphics chips (Intel graphics) or weak/old GPUs (lower end made before 2007). Recommend to be used with the competitive performance or maximum performance presets. **WARNING: can potentially REDUCE performance on other graphics cards!!!**
+* **Bad CPU** (badcpu) - Optimizations that generally do not affect quality for bad CPUs with two or less threads. Recommend to be used with the stripped performance, maximum performance or competitive performance preset. **WARNING: can potentially REDUCE performance on other CPUs!!!**
 * **Transparent Viewmodels** (transparent_viewmodels) - Enables support for transparent viewmodels. Note that this does not enable transparent viewmodels, your HUD must enable them. This only allows transparent viewmodels to work. Transparent viewmodels also require dxlevel 90 or higher.
