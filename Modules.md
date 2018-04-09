@@ -53,7 +53,7 @@ Modules are [used in presets](https://github.com/mastercoms/mastercomfig/tree/re
 
 Controls how fast you send and receive from the server.
 
-* **`packet_rate_congestion`**: A lower packet rate for congested network, usually WiFI
+* **`packet_rate_congestion`**: A lower packet rate for congested networks, usually WiFi
 * **`packet_rate_standard`**: The standard 66 packet rate which is the maximum for all normal servers.
 * **`packet_rate_high`**: A higher 133 packet rate for modded servers with a high tickrate.
 
