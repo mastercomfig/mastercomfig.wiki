@@ -7,6 +7,7 @@
 * [[Screenshots]]
 * [[Troubleshooting]]
 * [[List of custom configs]]
+* [Benchmark File](https://mega.nz/#!f8tlhDhR!nYgghqybOK15ObUykEczewB3242XHb_bJ4JP0rv1q6k)
 
 **OS Optimizations:**
 * [[Windows Systems]]
