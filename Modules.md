@@ -101,7 +101,8 @@ Controls how detailed objects are and how decorations fade in.
 * **`lod_low`**: Low  model detail. Decorations pop in quickly.
 * **`lod_medium`**: Low  model detail. Decorations fade in gradually.
 * **`lod_medium_high`**: Medium  model detail. Decorations fade in gradually.
-* **`lod_high `**: Forces high model detail regardless of distance. Decorations fade out only when very far away.
+* **`lod_high`**: High model detail. Decorations fade out only when far away.
+* **`lod_ultra`**: Forces high model detail regardless of distance. Decorations fade out only when far away.
 
 ### Lighting
 
@@ -110,8 +111,8 @@ Controls lighting fidelity: dynamic lights, how detailed lighting is, phong, rim
 * **`lighting_very_low`**: No dynamic lights. Very inaccurate, blocky lighting. No light brightness smoothing, lightwarps, phong, rimlights or lighting brightness boost
 * **`lighting_low`**: No dynamic lights. Inaccurate, blocky lighting. No light brightness smoothing, lightwarps, phong, rimlights or lighting brightness boost.
 * **`lighting_medium`**: No dynamic lights. No light brightness smoothing, lightwarps, phong, rimlights or lighting brightness boost.
-* **`lighting_medium_high`**: No dynamic lights. No light brightness smoothing or lightwarps.
-* **`lighting_high`**: Some dynamic lights. Detailed lighting. No light brightness smoothing or lightwarps.
+* **`lighting_medium_high`**: No dynamic lights. No lightwarps.
+* **`lighting_high`**: Some dynamic lights. Detailed lighting. No lightwarps.
 * **`lighting_very_high`**: Some dynamic lights. Detailed lighting.
 * **`lighting_ultra`**: A lot of dynamic lights. Extremely detailed lighting. Extra lighting brightness boost.
 
@@ -301,8 +302,8 @@ Controls the enhanced 3D skybox enabled in most maps
 Controls cloth and joint physics on some items like the fish and skull bat
 
 * **`jigglebones_off`**: Always disable jigglebones
-* **`jigglebones_low`**: Disable jigglebones only if the framerate is below 67FPS
-* **`jigglebones_high`**: Never disable jigglebones
+* **`jigglebones_on`**: Disable jigglebones only if the framerate is below 67FPS
+* **`jigglebones_force_on`**: Never disable jigglebones
 
 ### Texture quality
 
