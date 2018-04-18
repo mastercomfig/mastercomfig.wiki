@@ -11,4 +11,5 @@ This is a list of mastercomfig custom configs by members of the community.
 * [tominomo's custom.cfg](https://pastebin.com/V3fUgSUG)
 * [rm's custom.cfg](https://pastebin.com/xCsARMVY)
 * [JarateKing's jarconfig](https://github.com/JarateKing/jarconfig)
+* [Jack Stanley's custom.cfg](https://pastebin.com/raw/L8Na9hPM)
 
