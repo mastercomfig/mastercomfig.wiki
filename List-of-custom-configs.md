@@ -9,5 +9,6 @@ This is a list of mastercomfig custom configs by members of the community.
 * [Ringo's custom.cfg](https://pastebin.com/78FytNUc)
 * [Zee's custom.cfg](https://pastebin.com/7viqyaJx)
 * [schaden's custom.cfg](https://pastebin.com/V3fUgSUG)
+* [rm's custom.cfg](https://pastebin.com/xCsARMVY)
 * [JarateKing's jarconfig](https://github.com/JarateKing/jarconfig)
 
