@@ -20,7 +20,7 @@ Modules are [used in presets](https://github.com/mastercoms/mastercomfig/tree/re
    * [General Post Processing](#general-post-processing)
    * [Pyrovision](#pyrovision)
    * [Motion blur](#motion-blur)
-   * [Antialiasing](#antialiasing)
+   * [Software Antialiasing](#antialiasing)
    * [MSAA Antialiasing](#msaa-antialiasing)
    * [Texture filtering](#texture-filtering)
    * [Characters](#characters)
@@ -189,7 +189,7 @@ Controls blurring effect from rotation and movement
 
 ### Antialiasing
 
-Controls additional antialiasing passes (CSAA and software AA)
+Controls additional antialiasing passes (software AA)
 
 * **`aa_off`**: Turns off additional antialiasing
 * **`aa_medium`**: 2x CSAA, enhanced fence and grass antialiasing, HUD software antialiasing
@@ -197,13 +197,16 @@ Controls additional antialiasing passes (CSAA and software AA)
 
 ### MSAA Antialiasing
 
-Controls the main hardware based MSAA antialiasing
+Controls the main hardware based MSAA antialiasing (and CSAA, if you have an Nvidia card that supports it).
 
-* **`aa_msaa_off`**: Turns off MSAA
+* **`aa_msaa_off`**: Turns off MSAA and CSAA
 * **`aa_msaa_2x`**: MSAA 2x
 * **`aa_msaa_4x`**: MSAA 4x
+* **`aa_msaa_6x`**: MSAA 6x (most GPUs won't support this option)
+* **`aa_msaa_8x_csaa`**: MSAA 8x + CSAA 2x
+* **`aa_msaa_16x_csaa`**: MSAA 4x + CSAA 4x
 * **`aa_msaa_8x`**: MSAA 8x
-* **`aa_msaa_16x`**: MSAA 16x
+* **`aa_msaa_16xq_csaa`**: MSAA 8x + CSAA 2x
 
 ### Texture filtering
 
