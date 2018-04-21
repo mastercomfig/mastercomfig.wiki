@@ -8,7 +8,7 @@ Try a desktop oriented kernel like [Liquorix](https://liquorix.net/) or [Zen](ht
 ## cpupower
 Use either the `performance`, `schedutil` or `ondemand` governors when playing TF2 by using `cpupower frequency-set -g performance`, for example. You can see available governors for your CPU with `cpupower frequency-info`.
 
-There is also a handy utility, aptly named [GameMode](https://liquorix.net/), released by Linux Porting House Feral Interactive, which will change the performance governer from the default cpu governer to `performance`.
+There is also a handy utility, aptly named [GameMode](https://github.com/FeralInteractive/gamemode), released by Linux Porting House Feral Interactive, which will change the performance governer from the default cpu governer to `performance`.
 
 ## irqbalance
 Balance IRQ interrupts across multiple cores by installing the `irqbalance` package on your distro and enabling the `irqbalance` service. This package is installed on most debian-based OS's by default, like Ubuntu and Linux Mint.
