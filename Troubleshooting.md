@@ -51,7 +51,7 @@ If TF2 is crashing to desktop after a custom map loading / after picking a class
 
 ## My autoexec isn't working
 
-The autoexec provided by mastercomfig is overriding your autoexec. You'll have to rename your `autoexec.cfg` to `custom.cfg`. If you are using the ZIP installation method, you will also have to uncomment `exec custom` in the mastercomfig_exec autoexec.
+The autoexec provided by mastercomfig is overriding your autoexec. You'll have to rename your `autoexec.cfg` to `custom.cfg`.
 
 ## Item panels are taking too long to load
 
