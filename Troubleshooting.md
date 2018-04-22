@@ -4,7 +4,8 @@ Enter `host_thread_mode 0` in console. When you're done, switch it back to `host
 
 ## TF2 crashes when entering a Competitive Matchmaking match
 
-This is due to the config reset feature of in-game competitive matchmaking. 
+This is due to the config reset feature of in-game competitive matchmaking.  
+Make sure you are using DirectX 9 (dxlevel 90 or above). Competitive Matchmaking does not work on DirectX 8 (See [official FAQ](http://www.teamfortress.com/meetyourmatch/faq/)).  
 Run `exec mm/override` in console on the main menu before you join a in-game 
 competitive match to make the config compatible with competitive matchmaking.
 
