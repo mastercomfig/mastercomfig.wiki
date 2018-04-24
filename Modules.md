@@ -169,7 +169,6 @@ Controls standard post processing effects
 * **`post_processing_medium`**: Enables color correction on entities as well
 * **`post_processing_medium_high`**: Enables LDR bloom
 * **`post_processing_high`**: Enables HDR and bloom
-* **`post_processing_ultra`**: Enables HDR, bloom and does post processing in multiple passes
 
 ### Pyrovision
 
@@ -192,8 +191,8 @@ Controls blurring effect from rotation and movement
 Controls additional antialiasing passes (software AA)
 
 * **`aa_off`**: Turns off additional antialiasing
-* **`aa_medium`**: 2x CSAA, enhanced fence and grass antialiasing, HUD software antialiasing
-* **`aa_high`**: 4x CSAA, enhanced fence and grass antialiasing, HUD and game software antialiasing
+* **`aa_medium`**: Enhanced fence and grass antialiasing, HUD software antialiasing
+* **`aa_high`**: Enhanced fence and grass antialiasing, HUD and game software antialiasing
 
 ### MSAA Antialiasing
 
