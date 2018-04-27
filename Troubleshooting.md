@@ -43,8 +43,6 @@ Enter `mat_forcemanagedtextureintohardware 0` in console. If it is still not fix
 
 Enter `r_hunkalloclightmaps 0` when you want to load that certain map. The lightmaps on a few maps are too big to store in the hunk, but it is better to store lightmaps in the hunk so keep this console variable at 1 if you can.
 
-Official maps known to be affected: `koth_lazarus`
-
 ## TF2 crashing on a custom map
 
 If TF2 is crashing to desktop after a custom map loading / after picking a class on a custom map enter `mat_phong 1` in console. The crashes are caused by lightmapped props and phong must be enabled to allow the map to load properly. All Valve maps except for `rd_asteroid` don't use lightmapped props. More information at [TF2Maps](https://tf2maps.net/threads/guide-prop-lightmaps.24682/).
