@@ -78,14 +78,6 @@ Controls how big packets are and how they are split up/compressed
 * **`packet_size_balanced`**: Uses a reasonably large packet size limit that should work with most routers except the lowest end ones.
 * **`packet_size_large`**: Uses big single packets with no compression for high end, fast (100Mbps+ upload) connections
 
-### Upload
-
-Controls how fast packets are sent to the server.
-
-Measure your upload speed at [speedtest.net](https://beta.speedtest.net/).
-
-Then [generate](https://mastercoms.github.io/mastercomfig/upload) your upload speed module.
-
 ### Downloads
 
 * **`download_all`**: Download all custom files from servers
