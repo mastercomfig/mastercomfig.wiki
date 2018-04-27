@@ -1,6 +1,8 @@
 Modules are groups of related commands with specific values for a certain use case or quality level.
 
-Modules are [used in presets](https://github.com/mastercoms/mastercomfig/tree/release/config/mastercomfig/cfg/presets) to set quality levels and can also be used in your `custom.cfg` to customize your config easily without searching for individual console variable values. Since they act like normal commands, they can also be used in console to easily change game settings.
+Modules are [used in presets](https://github.com/mastercoms/mastercomfig/tree/release/config/mastercomfig/cfg/presets) to set quality levels and can also be used in your `modules.cfg` to customize your config easily without searching for individual console variable values. Just alias the module name and then the module level you want in `modules.cfg`. For example, `alias textures textures_high`.
+
+Since modules act like normal commands, they can also be used in console to easily change game settings. So you could enter `textures_high` into console to temporarily set your texture quality to high for that game session.
 
 ## Navigation
 
