@@ -7,9 +7,9 @@ You should only be using one preset at a time.
 For more detailed information on what the presets set, you can check what [modules](https://github.com/mastercoms/mastercomfig/wiki/Modules) are [used in the presets](https://github.com/mastercoms/mastercomfig/tree/release/config/mastercomfig/cfg/presets).
 
 * **Ultra** — Absolute maximum quality without caring about performance.
-* **High** — Enables graphical features missing from default without making them very high quality.
+* **High** — Enables graphical features without making them very high quality.
 * **Medium High** — Disables unoptimized features and optimizes the game without making the game look bad.
-* **Medium** — The maximum performance you can get while enabling features that may give you an information advantage and disabling optimizations that may reduce accuracy.
+* **Medium** — The maximum performance you can get while enabling a few effects that may give you a slight edge.
 * **Medium Low** — The maximum performance you can get without making the game too hard to play because of awful visual quality and glitches.
 * **Low** — Maximum performance without caring much about visibility or possible bugs.
 * **Very Low** — Negatively affects playability by a lot and disables very essential features in desperation for performance.
