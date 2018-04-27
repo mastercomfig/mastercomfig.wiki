@@ -24,7 +24,7 @@ Any number of addons can be used together, unlike presets.
 * **No Footsteps** — Removes footstep sounds
 * **No Pyroland** — Removes Pyroland map textures
 * **No Soundscapes** — Remove soundscapes (ambient map noise)
-* **No Tutorial* — Disables tutorial messages and other popups 
+* **No Tutorial** — Disables tutorial messages and other popups 
 * **Mouse Tweaks** — Some optional mouse tweaks that arguably improve mouse input 
 can potentially REDUCE performance on other CPUs!!!**
 * **Transparent Viewmodels** — Enables support for transparent viewmodels. Note that this does not enable transparent viewmodels, your HUD must enable them. This only allows transparent viewmodels to work. Transparent viewmodels also require dxlevel 90 or higher.
