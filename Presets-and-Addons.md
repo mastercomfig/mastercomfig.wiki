@@ -25,8 +25,7 @@ Any number of addons can be used together, unlike presets.
 * **No Pyroland** — Removes Pyroland map textures
 * **No Soundscapes** — Remove soundscapes (ambient map noise)
 * **No Tutorial** — Disables tutorial messages and other popups 
-* **Mouse Tweaks** — Some optional mouse tweaks that arguably improve mouse input 
-can potentially REDUCE performance on other CPUs!!!**
+* **Mouse Tweaks** — Some optional mouse tweaks that arguably improve mouse input. Also makes the sniper scope sensitivity the same as your normal sensitivity for 16:9 resolutions.
 * **Transparent Viewmodels** — Enables support for transparent viewmodels. Note that this does not enable transparent viewmodels, your HUD must enable them. This only allows transparent viewmodels to work. Transparent viewmodels also require dxlevel 90 or higher.
-* **Bad GPU** — Optimizations that generally do not affect quality for weak integrated graphics chips (Intel graphics) or weak/old GPUs (lower end made before 2007). Recommend to be used with the competitive performance or maximum performance presets. **WARNING: can potentially REDUCE performance on other graphics cards!!!**
-* **Bad CPU** — Optimizations that generally do not affect quality for bad CPUs with two or less threads. Recommend to be used with the stripped performance, maximum performance or competitive performance preset. **WARNING:
+* **Bad GPU** — Optimizations that generally do not affect quality for weak integrated graphics chips (Intel graphics) or weak/old GPUs (lower end made before 2007). Recommended to be used with the Medium Low, Low or Very Low presets. **WARNING: can potentially REDUCE performance on other graphics cards!!!**
+* **Bad CPU** — Optimizations that generally do not affect quality for bad CPUs with two or less threads. Recommended to be used with the Low or Very Low presets. **WARNING: can potentially REDUCE performance on other CPUs!!!**
