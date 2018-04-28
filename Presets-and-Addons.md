@@ -4,7 +4,7 @@ Presets are overrides that quality levels for easy customization.
 
 You should only be using one preset at a time.
 
-For more detailed information on what the presets set, you can check what [modules](https://github.com/mastercoms/mastercomfig/wiki/Modules) are [used in the presets](https://github.com/mastercoms/mastercomfig/tree/release/config/mastercomfig/cfg/presets).
+For more detailed information on what the presets set, you can check what [modules](https://github.com/mastercoms/mastercomfig/wiki/Modules) are [used in the presets](https://github.com/mastercoms/mastercomfig/tree/release/config/cfg/presets).
 
 * **Ultra** — Absolute maximum quality without caring about performance.
 * **High** — Enables graphical features without making them very high quality.
