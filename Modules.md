@@ -238,8 +238,8 @@ Controls bullet holes and overall decal support
 Controls blood on hurt players and some bullet decals on props
 
 * **`decals_models_off`**: Disable model decals
-* **`decals_model_low`**: Allow up to 9 model decals
-* **`decals_model_high`**: Allow up to 32 model decals
+* **`decals_models_low`**: Allow up to 9 model decals
+* **`decals_models_high`**: Allow up to 32 model decals
 
 ### Map decals
 
