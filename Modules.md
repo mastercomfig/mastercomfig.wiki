@@ -196,7 +196,7 @@ Controls the main hardware based MSAA antialiasing (and CSAA, if you have an Nvi
 * **`aa_msaa_2x`**: MSAA 2x
 * **`aa_msaa_4x`**: MSAA 4x
 * **`aa_msaa_6x`**: MSAA 6x (most GPUs won't support this option)
-* **`aa_msaa_8x_csaa`**: MSAA 8x + CSAA 2x
+* **`aa_msaa_8x_csaa`**: MSAA 4x + CSAA 2x
 * **`aa_msaa_16x_csaa`**: MSAA 4x + CSAA 4x
 * **`aa_msaa_8x`**: MSAA 8x
 * **`aa_msaa_16xq_csaa`**: MSAA 8x + CSAA 2x
