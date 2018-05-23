@@ -21,14 +21,14 @@ gpu = GTX 960
 RAM = 32GB DDR4 @2133MHz CL15 
 
 
-tf_use_match_hud 1 
+> tf_use_match_hud 1 
 
-4812 frames 17.922 seconds 268.50 fps ( 3.72 ms/f) 41.251 fps variability
+> 4812 frames 17.922 seconds 268.50 fps ( 3.72 ms/f) 41.251 fps variability
 
 
-tf_use_match_hud 0 
+> tf_use_match_hud 0 
 
-4812 frames 16.368 seconds 293.99 fps ( 3.40 ms/f) 38.228 fps variability 
+> 4812 frames 16.368 seconds 293.99 fps ( 3.40 ms/f) 38.228 fps variability 
 
 
 Benchmarked relatively new hud element that's been added to the general game.
