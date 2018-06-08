@@ -3,13 +3,12 @@
 
 DXLevel Launch options are very system dependent so you will only find the best one by testing it yourself.
 
-However, `-dxlevel 98` is your best bet and works for most people.
+However, `-dxlevel 95` is your best bet and works for most people.
 
 ### Windows (recommended dxlevel)
-* **-dxlevel 98**: DirectX 9Ex
+* **-dxlevel 95**: DirectX 9Ex
 
 ### Windows (alternative dxlevels)
-* **-dxlevel 95**: Shader Model 3
 * **-dxlevel 90**: Shader Model 2
 * **-dxlevel 100**: DirectX 9Ex (max settings allowed, no GPU feature support checking)
 
