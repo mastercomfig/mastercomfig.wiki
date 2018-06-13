@@ -11,6 +11,8 @@ tf_hud_target_id_disable_floating_health 0
 tf_hud_target_id_alpha 100
 ```
 
+If it still doesn't work, use `tf_hud_target_id_disable_floating_health 1`.
+
 ## TF2 crashes when entering a Competitive Matchmaking match
 
 This is due to the config reset feature of in-game competitive matchmaking.  
