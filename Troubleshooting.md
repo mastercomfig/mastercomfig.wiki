@@ -2,6 +2,15 @@
 
 Enter `host_thread_mode 0` in console. When you're done, switch it back to `host_thread_mode 1`.
 
+## Team health icons are not showing
+
+```
+tf_healthicon_height_offset 10
+tf_hud_target_id_offset 0
+tf_hud_target_id_disable_floating_health 0
+tf_hud_target_id_alpha 100
+```
+
 ## TF2 crashes when entering a Competitive Matchmaking match
 
 This is due to the config reset feature of in-game competitive matchmaking.  
