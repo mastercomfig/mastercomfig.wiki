@@ -14,5 +14,5 @@ Open Power Options and select the High Performance power plan, or the Ultimate P
 
 ## Disable Unnecessary Services
 
-You can use the [W10Privacy tool](https://www.winprivacy.de/english-home/download) to reduce disk load and other workloads to [improve performance](https://www.phoronix.com/scan.php?page=article&item=windows10-w10priv-wsl).
+You can use the [W10Privacy tool](https://www.winprivacy.de/deutsch-start/download/) to reduce disk load and other workloads to [improve performance](https://www.phoronix.com/scan.php?page=article&item=windows10-w10priv-wsl).
 
