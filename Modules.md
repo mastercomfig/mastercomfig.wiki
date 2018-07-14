@@ -57,7 +57,6 @@ Controls how fast you send and receive from the server.
 
 * **`packet_rate_congestion`**: A lower packet rate for congested networks, usually WiFi
 * **`packet_rate_standard`**: The standard 66 packet rate which is the maximum for all normal servers.
-* **`packet_rate_high`**: A higher 133 packet rate for modded servers with a high tickrate.
 
 ### Snapshots
 
@@ -116,8 +115,8 @@ Controls shadow quality.
 
 * **`shadows_off`**: No shadows.
 * **`shadows_very_low`**: Up to 12 blob shadows.
-* **`shadows_low`**: Up to 18 blob shadows.
-* **`shadows_medium`**: Up to 18 proper shadows.
+* **`shadows_low`**: Up to 12 blob shadows.
+* **`shadows_medium`**: Up to 12 proper shadows.
 * **`shadows_high`**: Up to 18 high resolution shadows.
 * **`shadows_ultra`**: Up to 32 ultra resolution shadows.
 
