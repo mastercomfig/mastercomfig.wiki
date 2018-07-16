@@ -75,7 +75,6 @@ Controls how big packets are and how they are split up/compressed
 * **`packet_size_lowend`**: Uses big single packets while avoiding compression unless needed to avoid splitting up packets. This minimizes computations done on packets before sending.
 * **`packet_size_minimal`**: This minimizes data usage by aggressively compressing packets and avoiding splitting packets (which have more data size overhead than a single packet).
 * **`packet_size_balanced`**: Uses a reasonably large packet size limit that should work with most routers except the lowest end ones.
-* **`packet_size_large`**: Uses big single packets with no compression for high end, fast (100Mbps+ upload) connections
 
 ### Downloads
 
