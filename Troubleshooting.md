@@ -4,7 +4,7 @@ Enter `host_thread_mode 0` in console. When you're done, switch it back to `host
 
 ## Team health icons are not showing
 
-```
+```c
 tf_healthicon_height_offset 10
 tf_hud_target_id_offset 0
 tf_hud_target_id_disable_floating_health 0
