@@ -25,23 +25,23 @@ These should only be beneficial on low end machines. DirectX 9 takes better adva
 * **-dxlevel 90**: OpenGL Shader Model 2
 
 ## Launch Options
-**Recommended**: -novid -nojoy -nosteamcontroller -softparticlesdefaultoff -reuse
+**Recommended**: `-novid -nojoy -nosteamcontroller -softparticlesdefaultoff -reuse -nohltv`
 
 * **-novid**: disables Valve startup logo, saves time
 * **-nojoy**: stops Joystick system from starting up, faster startup and less memory usage
 * **-nosteamcontroller**: disable Steam controller system, faster startup, less memory usage and less input conflicts
 * **-softparticlesdefaultoff**: disable scene depth blending for particles and sprites, more FPS
 * **-reuse**:  allow network sockets to be reused when busy (sets `SO_REUSEADDR`), better network performance
+* **-nohltv**: disables SourceTV hosting, faster startup and less memory usage
 
 ## Extra Launch Options
 * **-console**: displays console on startup
 * **-r_emulate_gl**: emulates OpenGL on Windows, FPS boost on most GPUs. Does not work with the ESEA client, so remove it when you want to play in ESEA matches.
-* **-nohltv**: disables SourceTV, faster startup and less memory usage but can't spectate through SourceTV
 * **-nostartupsound**: disable game music on main menu
 * **-limitvsconst**: limits the hardware vertex shader constants to 256, FPS boost on weak GPUs
 * **-NoQueuedPacketThread**: disable the net queued packet thread, use with `net_queued_packet_thread 0`, use only on Linux, faster startup and less memory usage
-* **-threads X**: _ONLY USE THIS IF YOU HAVE 8 OR MORE THREADS_. How many extra worker threads are allowed. Set X to thread count minus four. If your value for threads is less than 4, there is no point to using `-threads`. More FPS and less FPS variance
-* **-freq x**: forces your refresh rate for when TF2 does not automatically detect it. for example, if you have a 144Hz monitor, x would be 144.
+* **-threads X**: _ONLY USE THIS IF YOU HAVE 4 OR MORE PHYSICAL CORES_. How many extra worker threads are allowed. Set X to CPU physical core count. If your value for `-threads` is less than 4, there is no point to using `-threads`. If used properly, results in more FPS and less FPS variance
+* **-freq x**: forces your refresh rate for when TF2 does not automatically detect it. for example, if you have a 144Hz monitor, x would be 144, for `-freq 144`.
 
 ## OpenGL Launch Options (Linux and macOS only)
 * **-gl_enablesamplerobjects** : use OpenGL Sampler Objects for better texture preloading (Linux only)
