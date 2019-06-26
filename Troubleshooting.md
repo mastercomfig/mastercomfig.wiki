@@ -47,7 +47,7 @@ mod_load_vcollide_async 0
 
 ## yttrium's viewmodels not preloading
 
-If you yttrium's viewmodels, the installer adds a preload command to your `autoexec.cfg`. However, since mastercomfig doesn't use your `autoexec.cfg`, you'll have to add this to your `custom.cfg`:
+If you use yttrium's viewmodels, the installer adds a preload command to your `autoexec.cfg`. However, since mastercomfig doesn't use your `autoexec.cfg`, you'll have to add this to your `custom.cfg`:
 
 ```c
 map_background preload_room; wait 10; disconnect
