@@ -36,7 +36,7 @@ These should only be beneficial on low end machines. DirectX 9 takes better adva
 
 ## Extra Launch Options
 * **-console**: displays console on startup
-* **-r_emulate_gl**: emulates OpenGL on Windows, FPS boost on most GPUs. Does not work with the ESEA client, so remove it when you want to play in ESEA matches.
+* **-r_emulate_gl**: downgrades DirectX feature level to ToGL's. Does not work with the ESEA client, due to the window title changing to have `(OpenGL)`, so remove it when you want to play in ESEA matches.
 * **-nostartupsound**: disable game music on main menu
 * **-limitvsconst**: limits the hardware vertex shader constants to 256, FPS boost on weak GPUs
 * **-NoQueuedPacketThread**: disable the net queued packet thread, use with `net_queued_packet_thread 0`, use only on Linux, faster startup and less memory usage
