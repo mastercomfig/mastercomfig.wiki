@@ -195,14 +195,14 @@ Controls additional antialiasing passes (software AA)
 
 Controls the main hardware based MSAA antialiasing (and CSAA, if you have an Nvidia card that supports it).
 
-* **`aa=msaa_off`**: Turns off MSAA and CSAA
-* **`aa=msaa_2x`**: MSAA 2x
-* **`aa=msaa_4x`**: MSAA 4x
-* **`aa=msaa_6x`**: MSAA 6x (most GPUs won't support this option)
-* **`aa=msaa_8x_csaa`**: MSAA 4x + CSAA 2x
-* **`aa=msaa_16x_csaa`**: MSAA 4x + CSAA 4x
-* **`aa=msaa_8x`**: MSAA 8x
-* **`aa=msaa_16xq_csaa`**: MSAA 8x + CSAA 2x
+* **`aa_msaa=off`**: Turns off MSAA and CSAA
+* **`aa_msaa=2x`**: MSAA 2x
+* **`aa_msaa=4x`**: MSAA 4x
+* **`aa_msaa=6x`**: MSAA 6x (most GPUs won't support this option)
+* **`aa_msaa=8x_csaa`**: MSAA 4x + CSAA 2x
+* **`aa_msaa=16x_csaa`**: MSAA 4x + CSAA 4x
+* **`aa_msaa=8x`**: MSAA 8x
+* **`aa_msaa=16xq_csaa`**: MSAA 8x + CSAA 2x
 
 ### Texture filtering
 
