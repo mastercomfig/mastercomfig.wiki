@@ -163,9 +163,9 @@ Controls standard post processing effects
 
 * **`post_processing=off`**: No post processing
 * **`post_processing=low`**: Enables basic color correction
-* **`post_processing=medium`**: Enables color correction on entities as well
-* **`post_processing=medium_high`**: Enables LDR bloom
-* **`post_processing=high`**: Enables HDR and bloom
+* **`post_processing=medium`**: Enables LDR bloom
+* **`post_processing=high`**: Enables standard HDR and bloom
+* **`post_processing=ultra`**: Enables precise HDR and bloom
 
 ### Pyrovision
 
