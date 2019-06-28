@@ -1,5 +1,6 @@
 Modules are groups of related commands with specific values for a certain use case or quality level.
 
+## How to use
 Modules are [used in presets](https://github.com/mastercoms/mastercomfig/tree/release/config/cfg/presets) to set quality levels and can also be used in your `modules.cfg` to customize your config easily without searching for individual console variable values. Just put your desired module level in `modules.cfg`. For example, `textures=high`.
 
 ### Advanced
