@@ -188,8 +188,8 @@ Controls blurring effect from rotation and movement
 Controls additional antialiasing passes (software AA)
 
 * **`aa=off`**: Turns off additional antialiasing
-* **`aa=medium`**: Enhanced fence and grass antialiasing, HUD software antialiasing
-* **`aa=high`**: Enhanced fence and grass antialiasing, HUD and game software antialiasing
+* **`aa=medium`**: Enhanced fence and grass antialiasing
+* **`aa=high`**: Enhanced fence and grass antialiasing, game software antialiasing
 
 ### MSAA Antialiasing
 
