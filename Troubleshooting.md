@@ -24,7 +24,7 @@ r_drawviemodel 1
 
 This is due to the config reset feature of in-game competitive matchmaking.  
 Make sure you are using DirectX 9 (dxlevel 90 or above). Competitive Matchmaking does not work on DirectX 8 (See [official FAQ](http://www.teamfortress.com/meetyourmatch/faq/)).  
-Run `exec mm/override` in console on the main menu before you join a in-game 
+Run `mm_override` in console on the main menu before you join a in-game 
 competitive match to make the config compatible with competitive matchmaking.
 
 ## TF2 crashes on startup
