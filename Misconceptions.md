@@ -13,7 +13,6 @@ These launch options may be creating an improper video mode, which is not prefer
 ## Bad CVars
 * `mat_shadowstate` : Does not exist
 * `mat_parallaxmap` : Does not exist
-* `mat_reducefillrate 1` : Sets shader detail to low. Uses some DX8 features which puts more load to CPU, which is bad since TF2 is already very CPU dependent and uses little GPU. Use only if you got a bad GPU. Otherwise, use `mat_reducefillrate 0`, which sets shader detail to high.
 * `mat_max_worldmesh_vertices 512` : The minimum value for this is 1024, not 512. This also increases the number of meshes used for the world, while reducing mesh complexity. This trade-off is only worth it for bad GPUs, like integrated graphics cards with no or poor hardware accelerated transform and vertex shader support.
 * `mat_forcehardwaresync 0` : Syncing frames is good, as it decreases input lag for just a few FPS. Also, this value is automatically determined based on the material queue mode.
 * `mem_max_heapsize` : This value isn't really used except in special, old software configurations. Setting it too high will cause massive GC pauses past around 512MB.
