@@ -11,4 +11,5 @@ This is a list of mastercomfig custom configs by members of the community.
 * [schaden](https://pastebin.com/V3fUgSUG)
 * [rm](https://pastebin.com/xCsARMVY)
 * [Jack Stanley](https://pastebin.com/raw/L8Na9hPM)
+* [steph](https://github.com/TheSqrtMinus1/stephconfig)
 
