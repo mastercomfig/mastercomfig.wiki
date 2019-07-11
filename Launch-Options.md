@@ -45,7 +45,6 @@ These should only be beneficial on low end machines. DirectX 9 takes better adva
 
 ## OpenGL Launch Options (Linux and macOS only)
 * **-gl_enablesamplerobjects** : use OpenGL Sampler Objects for better texture preloading (Linux only)
-* **-gl_texclientstorage** : reduce memory usage by relying on GPU memory instead of a host copy (macOS only)
 * **displayindex x**: use the monitor at the specified display index. starts at 0, which is the primary display.
 
 ## Niche Launch Options
