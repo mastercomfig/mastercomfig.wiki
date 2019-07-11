@@ -44,8 +44,12 @@ These should only be beneficial on low end machines. DirectX 9 takes better adva
 * **-freq x**: forces your refresh rate for when TF2 does not automatically detect it. for example, if you have a 144Hz monitor, x would be 144, for `-freq 144`.
 
 ## OpenGL Launch Options (Linux and macOS only)
-* **-gl_enablesamplerobjects** : use OpenGL Sampler Objects for better texture preloading (Linux only)
 * **displayindex x**: use the monitor at the specified display index. starts at 0, which is the primary display.
+
+### Linux Launch Options
+* **-gl_enablesamplerobjects** : use OpenGL Sampler Objects for better texture preloading
+- **-gl_nv_bindless_texturing** : use `NV_bindless_texture` for efficient texture handling if supported
+- **-gl_amd_pinned_memory** : use `AMD_pinned_memory` for efficient device memory handling if supported
 
 ## Niche Launch Options
 * **-nouserclip**: uses software clipping instead of hardware user clip planes, FPS increase or decrease depends on your CPU+GPU
