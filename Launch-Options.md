@@ -39,7 +39,6 @@ These should only be beneficial on low end machines. DirectX 9 takes better adva
 * **-r_emulate_gl**: downgrades DirectX feature level to ToGL's. Does not work with the ESEA client, due to the window title changing to have `(OpenGL)`, so remove it when you want to play in ESEA matches.
 * **-nostartupsound**: disable game music on main menu
 * **-limitvsconst**: limits the hardware vertex shader constants to 256, FPS boost on weak GPUs
-* **-NoQueuedPacketThread**: disable the net queued packet thread, use with `net_queued_packet_thread 0`, use only on Linux, faster startup and less memory usage
 * **-threads X**: _ONLY USE THIS IF YOU HAVE 4 OR MORE PHYSICAL CORES_. How many extra worker threads are allowed. Set X to CPU physical core count. If your value for `-threads` is less than 4, there is no point to using `-threads`. If used properly, results in more FPS and less FPS variance
 * **-freq x**: forces your refresh rate for when TF2 does not automatically detect it. for example, if you have a 144Hz monitor, x would be 144, for `-freq 144`.
 
@@ -50,6 +49,7 @@ These should only be beneficial on low end machines. DirectX 9 takes better adva
 * **-gl_enablesamplerobjects** : use OpenGL Sampler Objects for better texture preloading
 - **-gl_nv_bindless_texturing** : use `NV_bindless_texture` for efficient texture handling if supported
 - **-gl_amd_pinned_memory** : use `AMD_pinned_memory` for efficient device memory handling if supported
+* **-NoQueuedPacketThread**: disable the net queued packet thread, use with `net_queued_packet_thread 0`
 
 ## Niche Launch Options
 * **-nouserclip**: uses software clipping instead of hardware user clip planes, FPS increase or decrease depends on your CPU+GPU
