@@ -47,8 +47,8 @@ These should only be beneficial on low end machines. DirectX 9 takes better adva
 
 ### Linux Launch Options
 * **-gl_enablesamplerobjects** : use OpenGL Sampler Objects for better texture preloading
-- **-gl_nv_bindless_texturing** : use `NV_bindless_texture` for efficient texture handling if supported
-- **-gl_amd_pinned_memory** : use `AMD_pinned_memory` for efficient device memory handling if supported
+* **-gl_nv_bindless_texturing** : use `NV_bindless_texture` for efficient texture handling if supported
+* **-gl_amd_pinned_memory** : use `AMD_pinned_memory` for efficient device memory handling if supported
 * **-NoQueuedPacketThread**: disable the net queued packet thread, use with `net_queued_packet_thread 0`
 
 ## Niche Launch Options
