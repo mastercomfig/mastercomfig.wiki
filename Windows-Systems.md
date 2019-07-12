@@ -1,10 +1,7 @@
 # Performance
 
 ## Disable Xbox Game DVR
-https://support.steampowered.com/kb_article.php?ref=6239-DZCB-8600
-
-## Disable Xbox Game Mode
-https://www.tenforums.com/tutorials/75936-turn-off-game-mode-windows-10-a.html
+https://us.battle.net/support/en/article/92046
 
 ## Disable Fullscreen Optimizations
 Right click on `hl2.exe`, click Properties, go to the Compatibility tab, and then check the box that says `Disable Fullscreen Optimizations`.
