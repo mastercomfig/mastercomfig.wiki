@@ -16,7 +16,6 @@ Since modules alises act like normal commands, they can also be used in console 
    * [Packet rate](#packet-rate)
    * [Snapshots](#snapshots)
    * [Packet size](#packet-size)
-   * [Upload rate](#upload)
    * [Downloads](#downloads)
 * [Rendering modules](#rendering-modules)
    * [Level of detail](#level-of-detail)
