@@ -105,8 +105,8 @@ Controls how detailed objects are and how decorations fade in.
 Controls lighting fidelity: dynamic lights, how detailed lighting is, phong, rimlights, light averaging, lightwarps, and ambient boost.
 
 * **`lighting=very_low`**: No dynamic lights. Very inaccurate, blocky lighting. No light brightness smoothing, lightwarps, phong, rimlights or lighting brightness boost
-* **`lighting=low`**: No dynamic lights. Inaccurate, blocky lighting. No light brightness smoothing, lightwarps, phong, rimlights or lighting brightness boost.
-* **`lighting=medium`**: No dynamic lights. No light brightness smoothing, lightwarps, phong, rimlights or lighting brightness boost.
+* **`lighting=low`**: No dynamic lights. Blocky lighting. No light brightness smoothing, lightwarps, phong, rimlights or lighting brightness boost.
+* **`lighting=medium`**: Some dynamic lights. No light brightness smoothing, lightwarps, phong, rimlights or lighting brightness boost.
 * **`lighting=medium_high`**: Some dynamic lights. No lightwarps.
 * **`lighting=high`**: Some dynamic lights. Detailed lighting. No lightwarps.
 * **`lighting=very_high`**: Some dynamic lights. Detailed lighting.
@@ -117,11 +117,11 @@ Controls lighting fidelity: dynamic lights, how detailed lighting is, phong, rim
 Controls shadow quality.
 
 * **`shadows=off`**: No shadows.
-* **`shadows=very_low`**: Up to 12 blob shadows.
-* **`shadows=low`**: Up to 12 blob shadows.
-* **`shadows=medium`**: Up to 12 proper shadows.
-* **`shadows=high`**: Up to 18 high resolution shadows.
-* **`shadows=ultra`**: Up to 32 ultra resolution shadows.
+* **`shadows=very_low`**: Up to 12 blob shadows, and no robot shadows.
+* **`shadows=low`**: Up to 12 low quality shadows, and low robot shadow distance.
+* **`shadows=medium`**: Up to 12 medium quality shadows, and medium robot shadow distance.
+* **`shadows=high`**: Up to 18 high resolution shadows, and high robot shadow distance.
+* **`shadows=ultra`**: Up to 32 ultra resolution shadows, and very high robot shadow distance.
 
 ### Effects
 
