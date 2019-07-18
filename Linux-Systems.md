@@ -44,7 +44,7 @@ restricted by VAC. So, do it at your own risk. I am not responsible for any VAC 
 ## Disabling shader compilation on start
 Although this config does allow for greater memory usage for the shader linking 
 that is run when the game launches, and removes outdated shader listings, some of you
-may not want to wait at all for the shaders to self-compile (particularly if you're running an older graphics card circa ~2009) because the driver may not allow for it.
+may not want to wait at all for the shaders to self-compile (particularly if you're running an older graphics card circa ~2009) because the device may not allow for it in a suitable amount of time.
 
 Disabling the shader linking **_will decrease performance_** and will increase
 stutters as shaders are loaded on demand, or in some cases, they may not work at all.
