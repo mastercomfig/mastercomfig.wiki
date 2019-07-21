@@ -27,13 +27,11 @@ Make sure you are using DirectX 9 (dxlevel 90 or above). Competitive Matchmaking
 Run `mm_override` in console on the main menu before you join a in-game 
 competitive match to make the config compatible with competitive matchmaking.
 
-## TF2 crashes on startup
-
-Also make sure you don't have any infinite loops caused by an `exec autoexec` in your custom configs.
-
 ## TF2 exits on startup
 
-This is due a bug from a recent update that causes `mat_antialias` to crash the game when run on startup. Remove `mat_antialias` from your custom.cfg if you have it, remove `-dxlevel` from your launch options and remove any line with `mat_antialias` in your `tf/cfg/config.cfg` file.
+This is due a bug from a recent update that causes `mat_antialias` to crash the game when run on startup. Remove `mat_antialias` from your custom configs if you have it, remove `-dxlevel` from your launch options and remove any line with `mat_antialias` in your `tf/cfg/config.cfg` file.
+
+Also make sure you don't have any infinite loops caused by an `exec autoexec` in your custom configs.
 
 ## Animation and/or model mods not working
 
@@ -47,7 +45,7 @@ mod_load_vcollide_async 0
 
 ## yttrium's viewmodels not preloading
 
-If you use yttrium's viewmodels, the installer adds a preload command to your `autoexec.cfg`. However, since mastercomfig doesn't use your `autoexec.cfg`, you'll have to add this to your `custom.cfg`:
+If you use yttrium's viewmodels, the installer adds a preload command to your `autoexec.cfg`. However, since mastercomfig doesn't use your `autoexec.cfg`, you'll have to add this to your `user/autoexec.cfg`:
 
 ```c
 map_background preload_room; wait 10; disconnect
@@ -61,17 +59,13 @@ Preloading conflicts with a memory usage optimization in mastercomfig. Set `cl_a
 
 Enter `mat_forcemanagedtextureintohardware 0` in console. If it is still not fixed, use `mat_mipmaptextures 0`, at a performance loss.
 
-## Engine hunk overflow on custom maps
-
-Enter `r_hunkalloclightmaps 0` when you want to load that certain map. The lightmaps on a few maps are too big to store in the hunk, but it is better to store lightmaps in the hunk so keep this console variable at 1 if you can.
-
 ## TF2 crashing on a custom map
 
 If TF2 is crashing to desktop after a custom map loading / after picking a class on a custom map enter `mat_phong 1` in console. The crashes are caused by lightmapped props and phong must be enabled to allow the map to load properly. All Valve maps except for `rd_asteroid` don't use lightmapped props. More information at [TF2Maps](https://tf2maps.net/threads/guide-prop-lightmaps.24682/).
 
 ## My autoexec isn't working
 
-The autoexec provided by mastercomfig is overriding your autoexec. You'll have to rename your `autoexec.cfg` to `custom.cfg`.
+The autoexec provided by mastercomfig is overriding your autoexec. You'll have to move your `autoexec.cfg` to a new folder in `tf/cfg` called `user`.
 
 ## Item panels are taking too long to load
 
