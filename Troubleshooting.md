@@ -35,7 +35,7 @@ Also make sure you don't have any infinite loops caused by an `exec autoexec` in
 
 ## Animation and/or model mods not working
 
-If you are trying to use this sort of mod and preload it to bypass `sv_pure`, people have found async disk loading to be incompatible with preloading, so you'll have to add this to your `user/.cfg`:
+If you are trying to use this sort of mod and preload it to bypass `sv_pure`, people have found async disk loading to be incompatible with preloading, so you'll have to add this to your `user/autoexec.cfg`:
 
 ```c
 mod_load_anims_async 0
