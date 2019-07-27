@@ -36,7 +36,7 @@ These should only be beneficial on low end machines. DirectX 9 takes better adva
 
 ## Extra Launch Options
 * **-console**: displays console on startup
-* **-r_emulate_gl**: downgrades DirectX feature level to ToGL's. Does not work with the ESEA client, due to the window title changing to have `(OpenGL)`, so remove it when you want to play in ESEA matches.
+* **-r_emulate_gl**: downgrades DirectX feature level to ToGL's
 * **-nostartupsound**: disable game music on main menu
 * **-limitvsconst**: limits the hardware vertex shader constants to 256, FPS boost on weak GPUs
 * **-threads X**: _ONLY USE THIS IF YOU HAVE 4 OR MORE PHYSICAL CORES_. How many extra worker threads are allowed. Set X to CPU physical core count. If your value for `-threads` is less than 4, there is no point to using `-threads`. If used properly, results in more FPS and less FPS variance
