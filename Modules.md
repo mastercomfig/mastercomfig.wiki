@@ -69,6 +69,7 @@ Controls how reliable to consider the snapshots you receive from the server to a
 
 * **`snapshots=unreliable`**: Heavily protects against packet loss by using every 3rd snapshot
 * **`snapshots=safe`**: Safest option with minimal snapshot delay by using every other snapshot
+* **`snapshots=balanced`**: Even less snapshot delay with unreliable snapshot fallback to prevent infrequent packet loss issues
 * **`snapshots=lan`**: Very reliant on snapshots by using every snapshot. Only use on LAN.
 
 ### Packet size
