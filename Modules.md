@@ -107,8 +107,8 @@ Controls lighting fidelity: dynamic lights, how detailed lighting is, phong, rim
 
 * **`lighting=very_low`**: No dynamic lights. Very inaccurate, blocky lighting. No light brightness smoothing, lightwarps, phong, rimlights or lighting brightness boost
 * **`lighting=low`**: No dynamic lights. Blocky lighting. No light brightness smoothing, lightwarps, phong, rimlights or lighting brightness boost.
-* **`lighting=medium`**: Some dynamic lights. No light brightness smoothing, lightwarps, phong, rimlights or lighting brightness boost.
-* **`lighting=medium_high`**: Some dynamic lights. No lightwarps.
+* **`lighting=medium`**: No dynamic lights. No light brightness smoothing, lightwarps, phong, rimlights or lighting brightness boost.
+* **`lighting=medium_high`**: No dynamic lights. Detailed lighting. No lightwarps.
 * **`lighting=high`**: Some dynamic lights. Detailed lighting. No lightwarps.
 * **`lighting=very_high`**: Some dynamic lights. Detailed lighting.
 * **`lighting=ultra`**: A lot of dynamic lights. Extremely detailed lighting. Extra lighting brightness boost.
