@@ -1,1 +1,1 @@
-The mastercomfig wiki has been replaced with the [mastercomfig docs](https://docs.mastercomfig.com/en/latest/).
+The mastercomfig wiki has been replaced with the [mastercomfig docs](https://docs.mastercomfig.com/).
